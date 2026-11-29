@@ -13,8 +13,8 @@ public class TurretRotationSubsystem extends SubsystemBase {
     public static final double DEFAULT_D = 0;
 
     private static final double MOTOR_ENCODER_TICKS_PER_OUTPUT_REVOLUTION = 145.1;
-    private static final double MOTOR_GEAR_TEETH = 7.0;
-    private static final double TURRET_GEAR_TEETH = 15.0;
+    private static final double MOTOR_GEAR_TEETH = 56;
+    private static final double TURRET_GEAR_TEETH = 120;
     private static final double TICKS_PER_ROTATION =
             MOTOR_ENCODER_TICKS_PER_OUTPUT_REVOLUTION * TURRET_GEAR_TEETH / MOTOR_GEAR_TEETH;
     private static final double TICKS_PER_DEGREE = TICKS_PER_ROTATION / 360.0;

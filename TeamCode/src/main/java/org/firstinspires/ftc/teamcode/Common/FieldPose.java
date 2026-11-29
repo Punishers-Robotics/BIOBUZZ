@@ -15,13 +15,13 @@ public class FieldPose {
     // Field poses are defined for Blue and mirrored automatically for Red.
     public Pose getGoalPose(){
         if (robot.followerSubsystem.follower.pose().y() > 70.5){
-            return getPoseForAlliance(new Pose(82
-                    , 98));
+            return getPoseForAlliance(new Pose(85
+                    , 86));
         }
         else {
-            return getPoseForAlliance(new Pose(79, 56));
+            return getPoseForAlliance(new Pose(85, 56));
         }
-        }
+    }
 
 
     public static Pose startNearGoal() {
