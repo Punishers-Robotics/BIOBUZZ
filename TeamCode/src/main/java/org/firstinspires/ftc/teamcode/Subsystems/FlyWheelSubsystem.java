@@ -31,8 +31,8 @@ public class FlyWheelSubsystem extends SubsystemBase {
 
     @Override
     public void periodic() {
-        robot.telemetry().addData("Flywheel velocity", flyWheelMotor.getVelocity());
-        robot.telemetry().addData("Flywheel target velocity", -getFlywheelSpeed());
+//        robot.telemetry().addData("Flywheel velocity", flyWheelMotor.getVelocity());
+//        robot.telemetry().addData("Flywheel target velocity", -getFlywheelSpeed());
         setFlywheelMotor();
     }
 }

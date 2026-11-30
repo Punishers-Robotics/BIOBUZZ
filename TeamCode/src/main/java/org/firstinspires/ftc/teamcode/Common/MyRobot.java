@@ -55,6 +55,7 @@ public class MyRobot extends Robot {
         followerSubsystem = new FollowerSubsystem(this);
         flyWheelSubsystem = new FlyWheelSubsystem(this);
         turretRotationSubsystem = new TurretRotationSubsystem(this);
+        scheduler.registerSubsystem(transferSubsystem);
         scheduler.registerSubsystem(flowerServoSubsystem);
         scheduler.registerSubsystem(intakeSubsystem);
         scheduler.registerSubsystem(followerSubsystem);

@@ -6,13 +6,12 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.seattlesolvers.solverslib.command.CommandScheduler;
 import com.seattlesolvers.solverslib.command.button.Trigger;
 
+import org.firstinspires.ftc.teamcode.Commands.AutoIntakeCommand;
 import org.firstinspires.ftc.teamcode.Commands.ManualDriveFollowerCommand;
 import org.firstinspires.ftc.teamcode.Commands.SetFlowerServoClose;
 import org.firstinspires.ftc.teamcode.Commands.SetFlowerServoOpen;
 import org.firstinspires.ftc.teamcode.Commands.ShootCommand;
-import org.firstinspires.ftc.teamcode.Common.MatchState;
 import org.firstinspires.ftc.teamcode.Common.MyRobot;
-import org.firstinspires.ftc.teamcode.Subsystems.FollowerSubsystem;
 
 @TeleOp(name = "Tank Drive TeleOp")
 public class TankDriveTeleOp extends OpMode {
@@ -40,6 +39,8 @@ public class TankDriveTeleOp extends OpMode {
 
         new Trigger(() -> gamepad1.dpad_up)
                 .whileActiveOnce(new SetFlowerServoClose(robot));
+
+        CommandScheduler.getInstance().setDefaultCommand(robot.intakeSubsystem, new AutoIntakeCommand(robot));
 
     }
 

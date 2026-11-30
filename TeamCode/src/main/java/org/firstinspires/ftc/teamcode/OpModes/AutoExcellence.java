@@ -11,7 +11,7 @@ import com.seattlesolvers.solverslib.command.ParallelRaceGroup;
 import com.seattlesolvers.solverslib.command.SequentialCommandGroup;
 import com.seattlesolvers.solverslib.command.WaitCommand;
 
-import org.firstinspires.ftc.teamcode.Commands.AutoTransferCommand;
+import org.firstinspires.ftc.teamcode.Commands.AutoIntakeCommand;
 import org.firstinspires.ftc.teamcode.Commands.ResetRobotForTeleOpCommand;
 import org.firstinspires.ftc.teamcode.Commands.ShootCommand;
 import org.firstinspires.ftc.teamcode.Common.AutoStartPosition;
@@ -52,7 +52,7 @@ public class AutoExcellence extends LinearOpMode {
         }
 
         CommandScheduler scheduler = CommandScheduler.getInstance();
-        scheduler.setDefaultCommand(robot.transferSubsystem, new AutoTransferCommand(robot));
+        scheduler.setDefaultCommand(robot.intakeSubsystem, new AutoIntakeCommand(robot));
         scheduler.schedule(new ParallelDeadlineGroup(
                 new WaitCommand(AUTO_DURATION_MS),
                 new SequentialCommandGroup(

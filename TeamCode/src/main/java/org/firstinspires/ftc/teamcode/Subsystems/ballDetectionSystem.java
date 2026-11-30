@@ -13,8 +13,8 @@ public class ballDetectionSystem extends SubsystemBase {
     private boolean wasArtifactPreviouslyDetected = false;
     Rev2mDistanceSensor distanceSensor;
     public ballDetectionSystem(MyRobot robot){
-        this.robot=robot;
-        //distanceSensor=robot.hardwareMap().get(Rev2mDistanceSensor.class, "distanceSensor");
+        this.robot = robot;
+        distanceSensor = robot.hardwareMap().get(Rev2mDistanceSensor.class, "distanceSensor");
     }
     private void getDetectedArtifact(){
 
@@ -22,7 +22,7 @@ public class ballDetectionSystem extends SubsystemBase {
 
             if (wasArtifactPreviouslyDetected){
 
-                if (artifactDetectionTimer.seconds() > 0.35){
+                if (artifactDetectionTimer.seconds() > 0.8){
                     // A ball has been sitting in the slot for more than 0.35 seconds, so we are full
                     robot.isTransferFull = true;
                 }
@@ -58,12 +58,17 @@ public class ballDetectionSystem extends SubsystemBase {
         //       robot.telemetry().addData("Distance to artifact 2: ", distance2ToArtifact);
         //      robot.telemetry().addData("Read count: ", readCount++);
 
-        double INCHES_TO_DETECT_ARTIFACT = 5;
+        double INCHES_TO_DETECT_ARTIFACT = 12;
         if (distance1ToArtifact < INCHES_TO_DETECT_ARTIFACT){ //|| distance2ToArtifact < INCHES_TO_DETECT_ARTIFACT){
             isPresent = true;
         }
 
         return isPresent;
+    }
+
+    @Override
+    public void periodic() {
+        this.getDetectedArtifact();
     }
 }
 
