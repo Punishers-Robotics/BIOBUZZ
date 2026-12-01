@@ -17,7 +17,7 @@ public class AutoIntakeCommand extends CommandBase {
         if (robot.isShooting) {
             robot.intakeSubsystem.startIntakeMotorForShooting();
         } else if (!robot.isTransferFull) {
-            robot.intakeSubsystem.startIntakeMotor();
+            robot.intakeSubsystem.startIntakeMotorForShooting();
         } else {
             robot.intakeSubsystem.stopIntakeMotor();
         }
