@@ -63,10 +63,10 @@ public class TurretRotationSubsystem extends SubsystemBase {
         double outputPower = clamp(pidController.calculate(0, error), -1, 1);
         setTurretRotationMotor(outputPower);
 
-//        robot.telemetry().addData("Turret Angle", turretAngleDeg);
-//        robot.telemetry().addData("Target Angle", desiredTurretAngleDeg);
-//        robot.telemetry().addData("Error", error);
-//        robot.telemetry().update();
+        robot.telemetry().addData("Turret Angle", turretAngleDeg);
+        robot.telemetry().addData("Target Angle", desiredTurretAngleDeg);
+        robot.telemetry().addData("Error", error);
+        robot.telemetry().update();
     }
 
     private double clamp(double value, double min, double max) {

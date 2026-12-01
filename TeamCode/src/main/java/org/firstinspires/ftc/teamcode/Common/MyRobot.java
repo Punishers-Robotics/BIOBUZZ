@@ -10,6 +10,7 @@ import com.seattlesolvers.solverslib.command.Robot;
 
 import org.firstinspires.ftc.robotcore.external.Telemetry;
 //import org.firstinspires.ftc.teamcode.Subsystems.DriveSubsystem;
+import org.firstinspires.ftc.teamcode.Subsystems.BallDetectionSystem;
 import org.firstinspires.ftc.teamcode.Subsystems.FlowerServo;
 import org.firstinspires.ftc.teamcode.Subsystems.FollowerSubsystem;
 import org.firstinspires.ftc.teamcode.Subsystems.IntakeSubsystem;
@@ -32,6 +33,7 @@ public class MyRobot extends Robot {
     public LimelightSubsystem limelightSubsystem;
     public FollowerSubsystem followerSubsystem;
     public TurretRotationSubsystem turretRotationSubsystem;
+    public BallDetectionSystem ballDetectionSystem;
     public boolean useFixedTurret = false;
 
     private double driverAimAdjustment = 0;
@@ -54,13 +56,14 @@ public class MyRobot extends Robot {
         limelightSubsystem = new LimelightSubsystem(this);
         followerSubsystem = new FollowerSubsystem(this);
         flyWheelSubsystem = new FlyWheelSubsystem(this);
-        turretRotationSubsystem = new TurretRotationSubsystem(this);
+        ballDetectionSystem = new BallDetectionSystem(this);
         scheduler.registerSubsystem(transferSubsystem);
         scheduler.registerSubsystem(flowerServoSubsystem);
         scheduler.registerSubsystem(intakeSubsystem);
         scheduler.registerSubsystem(followerSubsystem);
         scheduler.registerSubsystem(flyWheelSubsystem);
         scheduler.registerSubsystem(intakeSubsystem);
+        scheduler.registerSubsystem(ballDetectionSystem);
        // scheduler.registerSubsystem(driveSubsystem);
         scheduler.registerSubsystem(limelightSubsystem);
         scheduler.registerSubsystem(turretRotationSubsystem);

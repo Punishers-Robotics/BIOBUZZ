@@ -50,20 +50,23 @@ public class FollowerSubsystem extends SubsystemBase {
         double dy = fieldPose.getGoalPose().y() - pose.y();
         double distance = Math.hypot(dx, dy);
 
-            double timeOfFlight = getTimeOfFlight();
+        double timeOfFlight = getTimeOfFlight();
 
-            double vx = velocity.vx;
-            double vy = velocity.vy;
+        double vx = velocity.vx;
+        double vy = velocity.vy;
 
-            double angularVelocity = velocity.omega;
+        double angularVelocity = velocity.omega;
 
-            double dx_robot = vx * timeOfFlight;
-            double dy_robot = vy * timeOfFlight;
-            double headingVelocityVector = angularVelocity * 0.135;
-            //sets new predicted pose
-            return new Pose(pose.x() + dx_robot, pose.y() + dy_robot,
-                    headingVelocityVector + pose.heading()
-            );
+        double dx_robot = vx * timeOfFlight;
+        double dy_robot = vy * timeOfFlight;
+        double headingVelocityVector = angularVelocity * 0.135;
+        //sets new predicted pose
+
+        return new Pose(pose.x(), pose.y(), pose.heading());
+
+        //return new Pose(pose.x() + dx_robot, pose.y() + dy_robot,
+        //        headingVelocityVector + pose.heading()
+        //);
     }
     public double getDistanceToGoal() {
         Pose predicted = getPredictedPoseForShot();
@@ -115,7 +118,7 @@ public class FollowerSubsystem extends SubsystemBase {
     public void periodic() {
         follower.update();
 
-        Pose currentPose = follower.pose();
+        //Pose currentPose = follower.pose();
 //        robot.telemetry().addData("frontLeft draw :",frontLeft.getCurrent(CurrentUnit.AMPS));
 //        robot.telemetry().addData("frontRight draw :",frontRight.getCurrent(CurrentUnit.AMPS));
 //        robot.telemetry().addData("rearLeft draw :", backLeft.getCurrent(CurrentUnit.AMPS));

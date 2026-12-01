@@ -7,12 +7,12 @@ import com.seattlesolvers.solverslib.command.SubsystemBase;
 import org.firstinspires.ftc.robotcore.external.navigation.DistanceUnit;
 import org.firstinspires.ftc.teamcode.Common.MyRobot;
 
-public class ballDetectionSystem extends SubsystemBase {
+public class BallDetectionSystem extends SubsystemBase {
     MyRobot robot;
     private ElapsedTime artifactDetectionTimer;
     private boolean wasArtifactPreviouslyDetected = false;
     Rev2mDistanceSensor distanceSensor;
-    public ballDetectionSystem(MyRobot robot){
+    public BallDetectionSystem(MyRobot robot){
         this.robot = robot;
         distanceSensor = robot.hardwareMap().get(Rev2mDistanceSensor.class, "distanceSensor");
     }
@@ -58,7 +58,7 @@ public class ballDetectionSystem extends SubsystemBase {
         //       robot.telemetry().addData("Distance to artifact 2: ", distance2ToArtifact);
         //      robot.telemetry().addData("Read count: ", readCount++);
 
-        double INCHES_TO_DETECT_ARTIFACT = 12;
+        double INCHES_TO_DETECT_ARTIFACT = 9;
         if (distance1ToArtifact < INCHES_TO_DETECT_ARTIFACT){ //|| distance2ToArtifact < INCHES_TO_DETECT_ARTIFACT){
             isPresent = true;
         }
