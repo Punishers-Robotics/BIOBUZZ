@@ -22,7 +22,8 @@ public class TurretRotationSubsystem extends SubsystemBase {
     private final DcMotorEx turretRotationMotor;
     private final MyRobot robot;
     private PIDController pidController;
-
+    private static final double MIN_ANGLE_DEG = -150;
+    private static final double MAX_ANGLE_DEG = 150;
     public TurretRotationSubsystem(MyRobot robot) {
         this.robot = robot;
 
@@ -39,8 +40,15 @@ public class TurretRotationSubsystem extends SubsystemBase {
     }
 
     public void setTurretRotationMotor(double power) {
+        double angleDeg = getTurretAngleDeg();
+
+        if ((angleDeg >= MAX_ANGLE_DEG && power > 0)
+                || (angleDeg <= MIN_ANGLE_DEG && power < 0)) {
+            power = 0;
+        }
+
         turretRotationMotor.setMode(DcMotor.RunMode.RUN_WITHOUT_ENCODER);
-        turretRotationMotor.setPower(power);
+        turretRotationMotor.setPower(clamp(power, -1, 1));
     }
 
     public int getTurretsPosition() {
@@ -52,21 +60,29 @@ public class TurretRotationSubsystem extends SubsystemBase {
         setTurretToDesiredAngle();
     }
 
+    private double getTurretAngleDeg() {
+        return getTurretsPosition() / TICKS_PER_DEGREE;
+    }
+
     public void setTurretToDesiredAngle() {
         double desiredTurretAngleDeg = robot.useFixedTurret
                 ? 0
                 : robot.followerSubsystem.getAngleToGoal();
-        desiredTurretAngleDeg = clamp(desiredTurretAngleDeg, -150, 150);
 
-        double turretAngleDeg = normalize(getTurretsPosition() / TICKS_PER_DEGREE);
-        double error = shortestAngleError(turretAngleDeg, desiredTurretAngleDeg);
+        desiredTurretAngleDeg = clamp(
+                desiredTurretAngleDeg, MIN_ANGLE_DEG, MAX_ANGLE_DEG);
+
+        double turretAngleDeg = getTurretAngleDeg();
+
+        // A limited-travel turret must not take shortcuts through +/-180.
+        double error = desiredTurretAngleDeg - turretAngleDeg;
         double outputPower = clamp(pidController.calculate(0, error), -1, 1);
         setTurretRotationMotor(outputPower);
 
-        robot.telemetry().addData("Turret Angle", turretAngleDeg);
-        robot.telemetry().addData("Target Angle", desiredTurretAngleDeg);
-        robot.telemetry().addData("Error", error);
-        robot.telemetry().update();
+        // robot.telemetry().addData("Turret Angle", turretAngleDeg);
+       // robot.telemetry().addData("Target Angle", desiredTurretAngleDeg);
+       // robot.telemetry().addData("Error", error);
+       // robot.telemetry().update();
     }
 
     private double clamp(double value, double min, double max) {
