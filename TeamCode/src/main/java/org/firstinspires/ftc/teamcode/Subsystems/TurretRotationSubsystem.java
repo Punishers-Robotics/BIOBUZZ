@@ -10,7 +10,7 @@ import org.firstinspires.ftc.teamcode.Common.MyRobot;
 
 public class TurretRotationSubsystem extends SubsystemBase {
     public static final double DEFAULT_P = 0.06;
-    public static final double DEFAULT_D = 0;
+    public static final double DEFAULT_D = 0.002;
 
     private static final double MOTOR_ENCODER_TICKS_PER_OUTPUT_REVOLUTION = 145.1;
     private static final double MOTOR_GEAR_TEETH = 56;

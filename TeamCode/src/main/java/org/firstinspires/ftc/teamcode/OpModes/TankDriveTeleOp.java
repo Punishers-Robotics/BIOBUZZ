@@ -1,5 +1,6 @@
 package org.firstinspires.ftc.teamcode.OpModes;
 
+import com.pedropathing.follower.Follower;
 import com.pedropathing.math.Pose;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
@@ -12,24 +13,24 @@ import org.firstinspires.ftc.teamcode.Commands.SetFlowerServoClose;
 import org.firstinspires.ftc.teamcode.Commands.SetFlowerServoOpen;
 import org.firstinspires.ftc.teamcode.Commands.ShootCommand;
 import org.firstinspires.ftc.teamcode.Common.MyRobot;
+import org.firstinspires.ftc.teamcode.Common.PathManager;
 
 @TeleOp(name = "Tank Drive TeleOp")
 public class TankDriveTeleOp extends OpMode {
 
     private MyRobot robot;
 
+    Follower follower;
     @Override
     public void init() {
         robot = new MyRobot(this);
+
 
         robot.followerSubsystem.follower.setPose(new Pose(81, 9, Math.toRadians(90)));
 
         robot.followerSubsystem.follower.manual(0, 0, 0);
 
-        CommandScheduler.getInstance().setDefaultCommand(
-                robot.followerSubsystem,
-                new ManualDriveFollowerCommand(robot)
-        );
+        CommandScheduler.getInstance().setDefaultCommand(robot.followerSubsystem, new ManualDriveFollowerCommand(robot));
 
         new Trigger(() -> gamepad1.right_bumper)
                 .whileActiveOnce(new ShootCommand(robot));

@@ -14,13 +14,14 @@ public class AutoIntakeCommand extends CommandBase {
 
     @Override
     public void execute() {
-        if (robot.isShooting) {
-            robot.intakeSubsystem.startIntakeMotorForShooting();
-        } else if (!robot.isTransferFull) {
-            robot.intakeSubsystem.startIntakeMotorForShooting();
-        } else {
-            robot.intakeSubsystem.stopIntakeMotor();
-        }
+//        if (robot.isShooting) {
+//            robot.intakeSubsystem.startIntakeMotorForShooting();
+//        } else if (!robot.isTransferFull) {
+//            robot.intakeSubsystem.startIntakeMotorForShooting();
+//        } else {
+//            robot.intakeSubsystem.stopIntakeMotor();
+//        }
+        robot.intakeSubsystem.startIntakeMotorForShooting();
     }
 
     @Override

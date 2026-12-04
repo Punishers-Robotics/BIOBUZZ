@@ -62,7 +62,7 @@ public class MatchState {
 
     private void updateStartingPose() {
         startingPose = autoStartPosition == AutoStartPosition.NearToGoal
-                ? FieldPose.startNearGoal()
+                ? FieldPose.startPose()
                 : FieldPose.startFarFromGoal();
     }
 }

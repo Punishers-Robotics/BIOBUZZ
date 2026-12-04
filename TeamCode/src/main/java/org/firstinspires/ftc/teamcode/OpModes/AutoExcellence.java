@@ -4,10 +4,8 @@ import com.pedropathing.follower.Follower;
 import com.pedropathing.math.Pose;
 import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
-import com.seattlesolvers.solverslib.command.Command;
 import com.seattlesolvers.solverslib.command.CommandScheduler;
 import com.seattlesolvers.solverslib.command.ParallelDeadlineGroup;
-import com.seattlesolvers.solverslib.command.ParallelRaceGroup;
 import com.seattlesolvers.solverslib.command.SequentialCommandGroup;
 import com.seattlesolvers.solverslib.command.WaitCommand;
 
@@ -20,135 +18,120 @@ import org.firstinspires.ftc.teamcode.Common.MatchState;
 import org.firstinspires.ftc.teamcode.Common.MyRobot;
 import org.firstinspires.ftc.teamcode.Common.PathManager;
 
-@Autonomous(name = "Auto Excellence")
+@Autonomous
 public class AutoExcellence extends LinearOpMode {
 
-    private static final long AUTO_DURATION_MS = 31000;
-    private static final long SHOOT_DURATION_MS = 400;
+    MyRobot robot;
+    Follower follower;
+    private long SHOOTING_WAIT_TIME = 700;
 
-    private MyRobot robot;
-    private Follower follower;
+    long WAITGATEINTAKE = 500;
+    long WITHTIMEOUTPATHTOGATEINTAKE = 1850;
+    long WAITTOSHOOT = 200;
 
     @Override
     public void runOpMode() throws InterruptedException {
         robot = new MyRobot(this);
-        MatchState matchState = MatchState.getInstance();
+        robot.useFixedTurret = false;
 
-        while (!isStarted() && !isStopRequested()) {
-            matchState.initializeForMatchWithGamepad(robot);
-            idle();
-        }
-        if (isStopRequested()) {
-            return;
+        while (!isStarted()) {
+            MatchState.getInstance().initializeForMatchWithGamepad(robot);
         }
 
         follower = robot.followerSubsystem.follower;
-        follower.setPose(matchState.getStartingPose());
-        PathManager pathManager = new PathManager(robot, matchState.getStartingPose());
+        follower.setPose(MatchState.getInstance().getStartingPose());
 
-        waitForStart();
-        if (isStopRequested()) {
-            return;
-        }
+        PathManager pathManager = new PathManager(robot, MatchState.getInstance().getStartingPose());
 
-        CommandScheduler scheduler = CommandScheduler.getInstance();
-        scheduler.setDefaultCommand(robot.intakeSubsystem, new AutoIntakeCommand(robot));
-        scheduler.schedule(new ParallelDeadlineGroup(
-                new WaitCommand(AUTO_DURATION_MS),
+        CommandScheduler.getInstance().schedule(
                 new SequentialCommandGroup(
                         new ParallelDeadlineGroup(
-                                pathManager.createFollowPathCommandWithPower(getInitialScorePose(), 0.7),
-                                new SequentialCommandGroup(new WaitCommand(700), timedShoot())
-                        ),
-                        pathManager.createFollowPathCommand(FieldPose.pgpPickup()),
-                        new ParallelRaceGroup(
-                                pathManager.createFollowPathCommand(FieldPose.pgpIntake()),
-                                new WaitCommand(600)
-                        ),
-                        pathManager.createFollowPathCommand(FieldPose.scoreNearGoalFar()),
-                        new WaitCommand(150),
-                        timedShoot(),
-                        new SequentialCommandGroup(
-                                new ParallelRaceGroup(
-                                        pathManager.createFollowPathCommand(FieldPose.emptyClassifierPose()),
-                                        new WaitCommand(1100)
-                                ),
-                                pathManager.createFollowPathCommandWithPower(FieldPose.emptyClassifier(), 0.9)
-                                        .withTimeout(230),
-                                new WaitCommand(1200)
-                        ),
-                        pathManager.createFollowPathCommandWithPower(FieldPose.scoreNearGoalFar(), 1),
-                        timedShoot(),
-                        new SequentialCommandGroup(
-                                new ParallelRaceGroup(
-                                        pathManager.createFollowPathCommand(FieldPose.emptyClassifierPose()),
-                                        new WaitCommand(1100)
-                                ),
-                                pathManager.createFollowPathCommandWithPower(FieldPose.emptyClassifier(), 0.9)
-                                        .withTimeout(230),
-                                new WaitCommand(1200)
-                        ),
-                        pathManager.createFollowPathCommandWithPower(FieldPose.scoreNearGoalFar(), 1),
-                        timedShoot(),
-                        pathManager.createFollowPathCommand(FieldPose.ppgIntake()),
-                        new SequentialCommandGroup(
-                                pathManager.createFollowPathCommand(FieldPose.scoreNearGoalFar()),
-                                new WaitCommand(350),
-                                timedShoot()
-                        ),
-                        new SequentialCommandGroup(
-                                new ParallelRaceGroup(
-                                        pathManager.createFollowPathCommand(FieldPose.emptyClassifierPose()),
-                                        new WaitCommand(1100)
-                                ),
-                                pathManager.createFollowPathCommandWithPower(FieldPose.emptyClassifier(), 0.9)
-                                        .withTimeout(230),
-                                new WaitCommand(1200)
-                        ),
-                        new SequentialCommandGroup(
-                                pathManager.createFollowPathCommand(FieldPose.scoreNearGoalFar()),
-                                timedShoot()
-                        ),
-                        pathManager.createFollowPathCommand(FieldPose.gppPickup()),
-                        pathManager.createFollowPathCommand(FieldPose.gppIntake()),
-                        pathManager.createFollowPathCommandWithPower(FieldPose.scoreNearGoalFar(), 1),
-                        timedShoot(),
-                        new SequentialCommandGroup(
-                                new ParallelRaceGroup(
-                                        pathManager.createFollowPathCommand(FieldPose.emptyClassifierPose()),
-                                        new WaitCommand(1100)
-                                ),
-                                pathManager.createFollowPathCommandWithPower(FieldPose.emptyClassifier(), 0.9)
-                                        .withTimeout(230),
-                                new WaitCommand(1200)
-                        ),
-                        new ParallelDeadlineGroup(
-                                pathManager.createFollowPathCommandWithPower(FieldPose.scoreEndOfAutoNear(), 1),
+                                new WaitCommand(33000),
                                 new SequentialCommandGroup(
-                                        new WaitCommand(820),
-                                        timedShoot(),
-                                        new ResetRobotForTeleOpCommand(robot)
+
+                                        pathManager.createFollowPathCommandWithPower(this.getInitialScorePose(), 0.67),
+                                        new WaitCommand(500),
+                                        new ShootCommand(robot),
+
+                                        pathManager.createFollowPathCommand(FieldPose.gardenPickup()),
+                                        pathManager.createFollowPathCommand(FieldPose.leftShootingPose()),
+
+
+                                        pathManager.createFollowPathCommand(FieldPose.leftFlowerIntake()),
+                                        new ShootCommand(robot),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.emptyClassifier(), 1, new Pose(15.6, 55.5))
+                                                .withTimeout(WITHTIMEOUTPATHTOGATEINTAKE),
+                                        new WaitCommand(WAITGATEINTAKE),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.scoreNearGoalFar(), 1, new Pose(15.6, 55.5)),
+                                        new ShootCommand(robot),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.emptyClassifier(), 1, new Pose(15.6, 55.5))
+                                                .withTimeout(WITHTIMEOUTPATHTOGATEINTAKE),
+                                        new WaitCommand(WAITGATEINTAKE),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.scoreNearGoalFar(), 1, new Pose(15.6, 55.5)),
+                                        new ShootCommand(robot),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.emptyClassifier(), 1, new Pose(15.6, 55.5))
+                                                .withTimeout(WITHTIMEOUTPATHTOGATEINTAKE),
+                                        new WaitCommand(WAITGATEINTAKE),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.scoreNearGoalFar(), 1, new Pose(15.6, 55.5)),
+                                        new ShootCommand(robot),
+
+                                        pathManager.createFollowPathCommandWithPower(FieldPose.ppgIntake(), 1),
+
+                                        pathManager.createFollowPathCommandWithPower(FieldPose.scoreNearGoalFar(), 1),
+                                        new ShootCommand(robot),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.emptyClassifier(), 1, new Pose(15.6, 55.5))
+                                                .withTimeout(WITHTIMEOUTPATHTOGATEINTAKE),
+                                        new WaitCommand(WAITGATEINTAKE),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.scoreNearGoalFar(), 1, new Pose(15.6, 55.5)),
+                                        new ShootCommand(robot),
+
+                                        pathManager.createFollowCurveCommandWithPower(FieldPose.emptyClassifier(), 1, new Pose(15.6, 55.5))
+                                                .withTimeout(WITHTIMEOUTPATHTOGATEINTAKE),
+                                        new WaitCommand(WAITGATEINTAKE),
+
+                                        new ParallelDeadlineGroup(
+                                                pathManager.createFollowPathCommandWithPower(FieldPose.scoreEndOfAutoNear(), 1),
+                                                new SequentialCommandGroup(
+                                                        new WaitCommand(920),
+                                                        new ShootCommand(robot)
+                                                )
+                                        )
+
                                 )
-                        )
+                        ),
+                        new ResetRobotForTeleOpCommand(robot)
                 )
-        ));
+        );
+
+        CommandScheduler.getInstance().setDefaultCommand(robot.intakeSubsystem, new AutoIntakeCommand(robot));
+
+        waitForStart();
 
         while (opModeIsActive()) {
-            scheduler.run();
-            telemetry.addData("Pose", follower.pose());
-            telemetry.addData("Initial score pose", getInitialScorePose());
+            CommandScheduler.getInstance().run();
+            telemetry.addData("getInitialScorePose", this.getInitialScorePose());
             telemetry.update();
         }
-        scheduler.reset();
     }
 
-    private Command timedShoot() {
-        return new ShootCommand(robot).withTimeout(SHOOT_DURATION_MS);
-    }
+    private Pose getInitialScorePose(){
+        Pose initialScoringFieldPose;
 
-    private Pose getInitialScorePose() {
-        return MatchState.getInstance().getAutoStartPosition() == AutoStartPosition.NearToGoal
-                ? FieldPose.scoreNearGoal()
-                : FieldPose.scoreFarFromGoal();
+        if (MatchState.getInstance().getAutoStartPosition() == AutoStartPosition.NearToGoal){
+            initialScoringFieldPose = FieldPose.scoreNearGoal();
+        }
+        else{
+            initialScoringFieldPose = FieldPose.scoreFarFromGoal();
+        }
+
+        return initialScoringFieldPose;
     }
 }

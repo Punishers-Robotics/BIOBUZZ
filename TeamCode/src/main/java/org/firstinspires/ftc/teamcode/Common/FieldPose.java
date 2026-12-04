@@ -15,14 +15,43 @@ public class FieldPose {
     // Field poses are defined for Blue and mirrored automatically for Red.
     public Pose getGoalPose(){
         if (robot.followerSubsystem.follower.pose().y() > 70.5){
-            return getPoseForAlliance(new Pose(85
+            return getPoseForAlliance(new Pose(83
                     , 86));
         }
         else {
-            return getPoseForAlliance(new Pose(85, 56));
+            return getPoseForAlliance(new Pose(83, 56));
         }
     }
 
+    ////new poses for Biobuzz
+    public static Pose rightShootingPose(){
+        return getPoseForAlliance(new Pose(46.6,9.8, Math.toRadians(180)));
+    }
+    public static Pose leftShootingPose(){
+        return getPoseForAlliance(new Pose(46.6, 147, Math.toRadians(270)));
+    }
+    public static Pose startPose(){
+        return getPoseForAlliance(new Pose(81, 9, Math.toRadians(90)));
+    }
+    public static Pose gardenPickup(){
+        return getPoseForAlliance(new Pose(8.9, 9.72, Math.toRadians(180)));
+    }
+    public static Pose rightFlowerPickupPose(){
+        return getPoseForAlliance((new Pose(17.38,46.88,Math.toRadians(180))));
+    }
+    public static Pose rightFlowerIntake(){
+        return getPoseForAlliance((new Pose(7,47,Math.toRadians(180))));
+    }
+    public static Pose leftFlowerPickupPose(){
+        return getPoseForAlliance(new Pose(46.79,127.19, Math.toRadians(90)));
+    }
+    public static Pose leftFlowerIntake(){
+        return getPoseForAlliance(new Pose(47,130, Math.toRadians(90)));
+    }
+
+
+
+    ////new poses for Biobuzz
 
     public static Pose startNearGoal() {
         return getPoseForAlliance(new Pose(23.66, 120.6, Math.toRadians(140.95)));
