@@ -6,13 +6,13 @@ public class MatchState {
 
     private static MatchState instance;
 
-    private Alliance alliance;
-    private AutoStartPosition autoStartPosition;
+    private Alliance selectedAlliance;
+    private StartingPosition selectedStartingPosition;
     private Pose startingPose;
 
     private MatchState() {
-        alliance = Alliance.Blue;
-        autoStartPosition = AutoStartPosition.FarFromGoal;
+        selectedAlliance = Alliance.Blue;
+        selectedStartingPosition = StartingPosition.RightWallHiveUp;
     }
 
     public static MatchState getInstance() {
@@ -25,31 +25,46 @@ public class MatchState {
 
     public void initializeForMatchWithGamepad(MyRobot robot) {
         if (robot.gamepad1().dpadLeftWasReleased()) {
-            alliance = Alliance.Blue;
+            selectedAlliance = Alliance.Blue;
         }
         if (robot.gamepad1().dpadRightWasReleased()) {
-            alliance = Alliance.Red;
+            selectedAlliance = Alliance.Red;
         }
+
+//        if (robot.gamepad1().dpadUpWasReleased()) {
+//            selectedStartingPosition = StartingPosition.RightWallHiveUp;
+//        }
+//        if (robot.gamepad1().dpadDownWasReleased()) {
+//            selectedStartingPosition = StartingPosition.LeftWallHiveDown;
+//        }
+
         if (robot.gamepad1().dpadUpWasReleased()) {
-            autoStartPosition = AutoStartPosition.NearToGoal;
+            StartingPosition[] positions = StartingPosition.values();
+
+            int next = (selectedStartingPosition.ordinal() + 1)
+                    % positions.length;
+
+            selectedStartingPosition = positions[next];
         }
+
         if (robot.gamepad1().dpadDownWasReleased()) {
-            autoStartPosition = AutoStartPosition.FarFromGoal;
+            selectedStartingPosition =
+                    StartingPosition.StartFromCurrentPosition;
         }
 
         updateStartingPose();
-        robot.telemetry().addData("Alliance", alliance);
-        robot.telemetry().addData("Auto start", autoStartPosition);
+        robot.telemetry().addData("Alliance", selectedAlliance);
+        robot.telemetry().addData("Auto start", selectedStartingPosition);
         robot.telemetry().addData("Starting pose", startingPose);
         robot.telemetry().update();
     }
 
     public Alliance getAlliance() {
-        return alliance;
+        return selectedAlliance;
     }
 
-    public AutoStartPosition getAutoStartPosition() {
-        return autoStartPosition;
+    public StartingPosition getSelectedStartingPosition() {
+        return selectedStartingPosition;
     }
 
     public Pose getStartingPose() {
@@ -61,8 +76,15 @@ public class MatchState {
     }
 
     private void updateStartingPose() {
-        startingPose = autoStartPosition == AutoStartPosition.NearToGoal
-                ? FieldPose.startPose()
-                : FieldPose.startFarFromGoal();
+        if (selectedStartingPosition == StartingPosition.RightWallHiveUp)
+            startingPose = FieldPose.startRightWallHiveUpPose();
+        else if (selectedStartingPosition == StartingPosition.LeftWallHiveDown)
+            startingPose = FieldPose.startLeftWallHiveDownPose();
+
+        // Intentionally do nothing for a selected start of StartFromCurrentPosition
+        // This is set by the Auto routine via setStartingPose at the end of Auto.
+        // The selection just provides the opportunity to opt-out of selecting a
+        // fixed start pose during a match, but allows the ability to practice
+        // in Teleop without first running Auto.
     }
 }

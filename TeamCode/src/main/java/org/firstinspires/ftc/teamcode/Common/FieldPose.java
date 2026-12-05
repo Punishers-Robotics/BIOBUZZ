@@ -12,29 +12,61 @@ public class FieldPose {
         this.robot = robot;
     }
 
+    private static final double FIELD_LENGTH = 141.5;
+    private static final double FIELD_WIDTH = 141.5;
+    public static final PoseFactory BluePoses = PoseFactory.radians();
+    public static final PoseFactory RedPoses =
+            BluePoses.mirrorX(FIELD_LENGTH / 2.0)
+                    .mirrorY(FIELD_WIDTH / 2.0);
+
+    public static final PoseFactory GoalRedPoses =
+            BluePoses.mirrorX(FIELD_WIDTH / 2.0);
+
     // Field poses are defined for Blue and mirrored automatically for Red.
     public Pose getGoalPose(){
         if (robot.followerSubsystem.follower.pose().y() > 70.5){
-            return getPoseForAlliance(new Pose(83
-                    , 86));
+            return getGoalPoseForAlliance(new Pose(83, 86));
         }
         else {
-            return getPoseForAlliance(new Pose(83, 56));
+            return getGoalPoseForAlliance(new Pose(83, 56));
         }
     }
-
-    ////new poses for Biobuzz
     public static Pose rightShootingPose(){
-        return getPoseForAlliance(new Pose(46.6,9.8, Math.toRadians(180)));
+        return getPoseForAlliance(new Pose(100, 125, Math.toRadians(270)));
     }
     public static Pose leftShootingPose(){
-        return getPoseForAlliance(new Pose(46.6, 147, Math.toRadians(270)));
+        return getPoseForAlliance(new Pose(81, 16, Math.toRadians(270)));
     }
-    public static Pose startPose(){
+    public static Pose startLeftWallHiveDownPose(){
         return getPoseForAlliance(new Pose(81, 9, Math.toRadians(90)));
     }
+    public static Pose startRightWallHiveUpPose(){
+        return getPoseForAlliance(new Pose(81, 132.5, Math.toRadians(270)));
+    }
+    public static Pose leaveRightWallStart(){
+        return getPoseForAlliance(new Pose(81, 120, Math.toRadians(270)));
+    }
     public static Pose gardenPickup(){
-        return getPoseForAlliance(new Pose(8.9, 9.72, Math.toRadians(180)));
+        return getPoseForAlliance(new Pose(118.5, 125, Math.toRadians(0)));
+    }
+
+    public static Pose gardenIntake(){
+        return getPoseForAlliance(new Pose(132.5, 128.5, Math.toRadians(0)));
+    }
+
+    public static Pose extraPickup(){
+        return getPoseForAlliance(new Pose(110, 20, Math.toRadians(270)));
+    }
+
+    public static Pose extraIntake(){
+        return getPoseForAlliance(new Pose(110, 8, Math.toRadians(270)));
+    }
+
+    public static Pose prePark(){
+        return getPoseForAlliance(new Pose(110, 45, Math.toRadians(0)));
+    }
+    public static Pose park(){
+        return getPoseForAlliance(new Pose(125, 45, Math.toRadians(0)));
     }
     public static Pose rightFlowerPickupPose(){
         return getPoseForAlliance((new Pose(17.38,46.88,Math.toRadians(180))));
@@ -49,70 +81,25 @@ public class FieldPose {
         return getPoseForAlliance(new Pose(47,130, Math.toRadians(90)));
     }
 
-
-
-    ////new poses for Biobuzz
-
-    public static Pose startNearGoal() {
-        return getPoseForAlliance(new Pose(23.66, 120.6, Math.toRadians(140.95)));
-    }
-
-    public static Pose startFarFromGoal() {
-        return getPoseForAlliance(new Pose(53, 7.5, Math.toRadians(90)));
-    }
-
     public static Pose scoreNearGoal() {
         return getPoseForAlliance(new Pose(62, 88.5, Math.toRadians(130)));
-    }
-
-    public static Pose scoreNearGoalFar() {
-        return getPoseForAlliance(new Pose(61, 75, Math.toRadians(205)));
-    }
-
-    public static Pose scoreEndOfAutoNear() {
-        return getPoseForAlliance(new Pose(64, 100, Math.toRadians(160)));
     }
 
     public static Pose scoreFarFromGoal() {
         return getPoseForAlliance(new Pose(55.8, 16.5, Math.toRadians(180)));
     }
 
-    public static Pose ppgIntake() {
-        return getPoseForAlliance(new Pose(23.5, 85, Math.toRadians(180)));
-    }
-
-    public static Pose pgpPickup() {
-        return getPoseForAlliance(new Pose(56, 60, Math.toRadians(180)));
-    }
-
-    public static Pose pgpIntake() {
-        return getPoseForAlliance(new Pose(16, 60, Math.toRadians(180)));
-    }
-
-    public static Pose gppPickup() {
-        return getPoseForAlliance(new Pose(50, 35.5, Math.toRadians(180)));
-    }
-
-    public static Pose gppIntake() {
-        return getPoseForAlliance(new Pose(16, 36, Math.toRadians(180)));
-    }
-
-    public static Pose emptyClassifierPose() {
-        return getPoseForAlliance(new Pose(23, 60, Math.toRadians(148.7)));
-    }
-
-    public static Pose emptyClassifier() {
-        return getPoseForAlliance(new Pose(8.5, 60.5, Math.toRadians(146)));
-    }
-
-
     private static Pose getPoseForAlliance(Pose pose){
-        Pose resultingPose = pose;
+        PoseFactory poseFactory =
+                MatchState.getInstance().getAlliance() == Alliance.Red ? RedPoses : BluePoses;
 
-        if (MatchState.getInstance().getAlliance() == Alliance.Red){
-            resultingPose = RED_ALLIANCE_POSES.of(pose.x(), pose.y(), pose.heading());
-        }
+        return poseFactory.of(pose.x(), pose.y(), pose.heading());
+    }
 
-        return resultingPose;
+    private static Pose getGoalPoseForAlliance(Pose pose){
+        PoseFactory poseFactory =
+                MatchState.getInstance().getAlliance() == Alliance.Red ? GoalRedPoses : BluePoses;
+
+        return poseFactory.of(pose.x(), pose.y(), pose.heading());
     }
 }

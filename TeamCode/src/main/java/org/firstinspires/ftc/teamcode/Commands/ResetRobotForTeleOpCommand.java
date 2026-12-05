@@ -20,7 +20,10 @@ public class ResetRobotForTeleOpCommand extends CommandBase {
         robot.followerSubsystem.follower.manual(0, 0, 0);
         robot.followerSubsystem.follower.update();
 
-        Pose finalPose = robot.followerSubsystem.follower.pose();
+        Pose current = robot.followerSubsystem.follower.pose();
+        Pose finalPose = new Pose(
+                current.x(), current.y(), current.heading());
+
         MatchState.getInstance().setStartingPose(finalPose);
         robot.telemetry().addData("Ending pose", finalPose);
     }
