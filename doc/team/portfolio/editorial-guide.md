@@ -22,7 +22,9 @@ For each proposed section or page, identify:
 | Award and criterion | Local criterion ID plus the official section/table reference; distinguish required, encouraged, and alternative topics. |
 | Source | The relevant Markdown record and specific supporting evidence. |
 | Support | Reported, evidence checked, or unresolved; assess how directly it supports the criterion. |
+| Reader takeaway and flow | One sentence the reader should remember; the sequence that explains why the work mattered, what students chose, and what they learned. |
 | Visible narrative/evidence | The explanation, result, diagram, or example judges can see on the page. |
+| Visual plan | What a photo, diagram, chart, or compact table will explain; its source, proposed caption, and availability. Name missing assets, or explain why text is clearer. |
 | Page location | Proposed page/section, or `Not allocated`; cover content does not count. |
 | Gap or follow-up | What is missing, uncertain, or needs student explanation/demonstration. |
 | Review | Human review status and any limitations that remain. |
@@ -36,7 +38,87 @@ Use the [starting page plan and story register](page-plan.md) to capture this
 mapping. Its budget is provisional; source evidence and human decisions determine
 the actual allocation. Do not treat reserved pages as required content.
 
+## Design for a busy reader
+
+The team's editorial priority is **easy to consume**: judges may be reading many
+portfolios before an event. A good story, clear flow, and explanatory pictures
+and diagrams matter more than packing every available fact onto a page.
+This is team guidance, not an additional FTC rule or a verified reading-time claim.
+
+Start each story with its main takeaway, not a list of activities. Give the
+reader a connected explanation: **challenge or goal -> choices and reasons ->
+evidence or reported observations -> learning and the next decision**. Adapt this
+sequence rather than making every page use identical headings. Across selected
+stories, establish context before mechanism details, define unfamiliar terms,
+and avoid repeating the same introduction or evidence.
+
+Support two reading depths. Headings, a short lead, visuals, and captions should
+reveal the main point on a skim. Nearby concise text should explain the reasoning,
+tradeoffs, evidence, and limitations for a closer read. Keep detailed history in
+records, but retain substantive award evidence inside the PDF. Easy to consume
+does not mean removing the engineering reasoning.
+
+Plan visuals before filling the page with prose:
+
+| Reader needs to understand | Useful visual when supported |
+|---|---|
+| How a mechanism works | Annotated photo or schematic showing the relevant parts and motion/material flow |
+| Why a revision was made | Before/after images with the changed feature and reason labeled |
+| How a system behaves | A short process or feedback-loop diagram with inputs, decisions, and outputs |
+| Why an option was chosen | A compact comparison or chart of the actual decision data |
+
+Use pictures and diagrams generously where they replace difficult explanation,
+not as decoration or a fixed image quota. Each visual needs a clear purpose,
+readable labels, and a caption explaining what to notice and why it matters.
+Keep captions beside their visuals; use whitespace and a clear reading order
+rather than dense paragraphs, giant tables, or collages of unreadable screenshots.
+Retain units, comparison conditions, and reported-versus-measured distinctions.
+
+For iteration photos, center each caption beneath the part or group it explains,
+using the actual image positions rather than equal-width page columns by default.
+Tell each change/reason/observation together; do not make readers reconstruct
+the discovery from fragments above and below an image. Pair a tall mechanism
+photo with a vertically centered, left-aligned explanation when that gives a
+clear reading order. Keep internal provenance cautions in records; express
+consequential evidence limits briefly beside the relevant claim. Keep the
+AI-assistance credit separate from technical captions.
+
+Use approved, traceable images. Diagrams may simplify supported concepts, but
+must be labeled as schematics where appropriate and must not invent geometry,
+test results, or demonstrated behavior. If an asset is missing, record the
+specific photo, annotation, or evidence needed and route it to a human; do not
+fabricate it or conceal the gap with a decorative placeholder.
+
+Before requesting review, inspect the rendered PDF at normal reading size.
+Can the main point be found from headings and visuals? Can the reader follow
+the decision and its support without hunting between pages? Address specific
+problems within the agreed layout; do not shrink text or force one story per page.
+
 ## Make the award connection explicit
+
+### Keep the team's voice consistent
+
+Write published team narratives in first-person plural: **we**, **our**, and
+**us**, including captions and callouts. Use "we chose" for decisions and
+"we observed" for qualitative observations. Preserve uncertainty in the same
+voice: "we have not measured reliability" or "we still need to document the
+test conditions," not a switch to an outside reviewer saying "the team reportedly."
+Do not turn a reported observation into a verified or measured result when
+changing voice. Source status and provenance remain in records and internal
+traceability; keep consequential limitations visible in the PDF.
+Attributed quotations and external-source descriptions may use their own voice.
+Review reports and factual records retain their separate reporting conventions.
+
+### Separate navigation from award connections
+
+Keep **Subject: Mechanical**, **Subject: Programming**, or **Subject: Outreach**
+in the shared subject badge. Use the same subject label across a multi-page
+story. Put supported award connections in a separate, explicitly labeled
+**Award connection: Think** line, not in the subject badge.
+Award labels identify the narrative connection, not qualification or coverage.
+Keep criterion IDs in source comments and the story register.
+Use page titles and section headings for story themes such as choices or
+learning; do not add them as unexplained navigation keywords.
 
 Use the published terminology where it accurately describes the work.
 Make it easy to recognize the connection through headings, concise statements,

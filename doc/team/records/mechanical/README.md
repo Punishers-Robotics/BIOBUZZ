@@ -46,7 +46,9 @@ the powered counter-roller, drivetrain replacement, and belt-spacing adjustments
 **Source:** User-supplied description in chat November 23, 2026; no durable source
 link supplied.  
 **Evidence status:** Reported design work and qualitative observations; no CAD,
-test logs, measurements, or videos were inspected for these claims.  
+test logs, measurements, or videos were inspected for the original claims.
+The November 24 photos below add visual evidence of four printed hood parts and
+the assembled counter-roller design, not independent verification of backspin behavior.  
 **Iteration dates and student contributors:** Not yet recorded
 
 The team reports following system-design principles: discuss the desired outcome,
@@ -68,15 +70,81 @@ Version counts remain approximate as reported. Intake-wedge counts refer to
 iterations distinct; the source does not identify them as the same component.
 
 The counter-roller speed relationship is reported as twice the flywheel speed.
-The source does not specify whether this is a commanded speed, a gearing-based
-ratio, or measured rotational speed. Roller diameter, rotation direction, and
-measurement details have not been supplied; do not infer surface-speed ratios
-or a validated zero-backspin result under all conditions.
+The November 24 follow-up below clarifies that the counter-roller is geared from
+the same motor as the flywheel. The earlier account did not identify that drive
+arrangement. Gear tooth counts, roller diameter, rotation direction, and speed
+measurement details remain unknown; do not infer surface-speed ratios or a
+validated zero-backspin result under all conditions.
 
 These updates establish that wood plates were used in the prototype, but do not
 identify every part made from wood. The described changes are not yet assigned
 to specific Ri3D/V1 dates. In particular, they do not resolve which flower-emptying
 version appeared in the [reported Ri3D video mention](2026-09-12-robot-in-three-days.md#supporting-evidence-and-follow-up).
+
+### Hood iterations: print direction and thickness
+
+**Status:** Draft; pending human review  
+**Source:** User-supplied photo and explanation in chat November 24, 2026.
+Original attachment:
+`07caddd0-74d4-40c7-bc0d-6aef2154d942-ea76c576-98bf-4f19-9c35-57606fd6c88f-clipboard.jpg`.
+No durable chat link supplied.  
+**Photo:** [Four hood iterations, left to right](../assets/mechanical/hood-iterations.jpg)  
+**Photo/iteration dates and creator:** Not yet recorded; the filename omits an
+activity date rather than using the intake date as the photograph date.  
+**Publication permission:** The user explicitly approved this image for the
+portfolio on November 24, 2026. Permission is separate from factual review.
+
+The inspected photo shows four blue printed hood parts arranged left to right.
+The user identifies them as four of the hood iterations, not the complete set of
+5+ hoods previously reported:
+
+| Photo position (not a version number) | Reported change and observation |
+|---|---|
+| Far left | Printed standing upright, leaving horizontal filament layers that reportedly increased backspin. |
+| Second from left | Printed lying down to achieve vertical filament layers; the team observed a slight reduction in backspin, but not elimination. |
+| Third and fourth | Subsequently iterated thickness; no thickness measurements or direction of change supplied. |
+
+The user reports that all four still resulted in backspin, prompting a different
+approach. This supplements the earlier hood/counter-roller history; it does not
+replace the 5+ total or identify dated version numbers. The causal explanation
+about filament layers and the backspin outcomes are team reports, not established
+by the still photograph. Test conditions and measurements remain unknown.
+The selected publishing copy is `portfolio/assets/hood-iterations.jpg`.
+
+**Clarification, November 24, 2026:** In follow-up chat, the user specified the
+upright-to-lying-down print orientation change and clarified that the vertical
+layers slightly reduced backspin: "Not perfect, but better." The earlier summary
+only recorded the intended reduction, not this reported partial improvement.
+All four still produced backspin, so the partial improvement does not contradict
+the decision to use a different approach. These are print orientations, not a
+claim that the photographed parts are positioned as they were during printing.
+
+### Final hood design: shared-motor counter-roller
+
+**Status:** Draft; pending human review  
+**Source:** User-supplied photo `Hood counter roller.jpg` and explanation in chat
+November 24, 2026; attachment identifier
+`9b5331b8-d8a8-4316-900b-7f9cb1e3df8d-Hood counter roller.jpg`.
+No durable chat link supplied.  
+**Photo:** [Final hood and counter-roller assembly](../assets/mechanical/hood-counter-roller.jpg)  
+**Photo/design dates, creator, and student contributors:** Not yet recorded  
+**Publication permission:** The user explicitly requested this photo appear in
+the portfolio with the hood iterations on November 24, 2026.
+
+The user identifies this as the final design after the hood alternatives and
+reports that the counter-roller eliminates all backspin. Their explanation is
+that it spins twice as fast as the flywheel, negating backspin, and is geared
+from the same motor that drives the flywheel. This clarifies the drive arrangement
+without supplying gear tooth counts or a measured speed/backspin test.
+
+The inspected photo shows the assembled blue hood, a small textured roller,
+gears, and the larger wheel below. It supports the assembly's appearance, not its
+operating speeds or the causal explanation. Backspin elimination remains the
+team's reported observation; conditions, trial counts, rotational-speed units,
+and measurements are not supplied. Do not equate the stated twice-speed
+relationship with a measured surface-speed ratio.
+The full publishing copy is `portfolio/assets/hood-counter-roller.jpg`.
+The filename omits an unknown photo date rather than assigning the intake date.
 
 ## Tests, decisions, and evidence
 

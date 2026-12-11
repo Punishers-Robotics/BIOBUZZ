@@ -1,7 +1,7 @@
 # 3D Printing Tips & Tricks at Fargo FTC Learning Days
 
 **Activity date:** November 14, 2026  
-**Student authors/contributors:** Student presenter(s); names not recorded  
+**Student authors/contributors:** Clark and Cooper (student presenters)  
 **Primary category:** Outreach / STEM awareness  
 **Status:** Draft  
 **Related current-details page:** [STEM awareness overview](README.md)
@@ -21,17 +21,39 @@ Attendance was described as "probably"; these are approximate audience counts,
 not verified headcounts. No counting method or instructor/audience overlap
 was specified.
 
+In chat on December 11, 2026, the user identified Clark and Cooper as the student
+presenters, described the topics and NDeavor location, and estimated an audience
+of roughly 25+ students and coaches. No durable source link supplied.
+These details remain reported; no presentation materials or attendance evidence
+were inspected. The earlier estimate of 20 students and 5 coaches is retained
+as source history, not a confirmed breakdown of the newer estimate.
+
 ## Purpose and actions
 
-Students presented "3D Printing Tips & Tricks" to other FTC teams at Fargo FTC
-Learning Days, identified in the source as hosted by NDSU and NDeavor.
+Clark and Cooper gave a 30-minute presentation, "3D Printing Tips & Tricks,"
+to other FTC teams at FTC Learning Days, hosted at NDeavor. The user described
+Learning Days as a gathering where local FTC teams learn and share information
+with one another. The earlier source identifies NDSU and NDeavor as hosts;
+the December account specifies NDeavor as the location without resolving
+NDSU's role.
+
+The students covered material choices, print orientation for stability and
+strength, nozzle-size choices, safety, ways to increase print success, and using
+3D printing to iterate quickly on designs. The specific materials, nozzle sizes,
+safety procedures, and examples taught have not yet been supplied.
 
 ## Results and observations
 
 The presentation is reported as completed, lasting **30 minutes** with
-**2 instructors**. The estimated audience was **approximately 20 students and
-5 coaches**. Instructor identities, their student/mentor breakdown, specific
-advice shared, and learning feedback have not yet been recorded.
+**2 student presenters**. The December account estimates **roughly 25+ students
+and coaches**; this is approximate attendance, not a verified headcount or a
+confirmed student/coach breakdown. The earlier estimate was approximately
+20 students and 5 coaches.
+
+The user described sharing the team's experience with competing FTC teams as an
+example of Gracious Professionalism and helping others improve. This preserves
+the team's reflection without claiming measured learning, adoption, or improved
+robot performance.
 
 Do not treat these estimates as unique season-wide reach, add instructors to
 the audience without confirming overlap, or infer preparation time from session

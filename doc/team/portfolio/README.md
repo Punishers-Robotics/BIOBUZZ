@@ -29,21 +29,36 @@ Students do not need to edit Typst. In a repository-connected chat:
 
 1. Say **"Record this update about our intake..."** and describe the work naturally.
    Review the proposed Markdown changes and resolve consequential questions.
-2. Separately say **"Update portfolio story MECH-01 from those records and build
-   the preview. Keep the existing layout and label missing evidence."**
-3. Open `build\portfolio.pdf` or download the **Portfolio PDF** Actions artifact
+2. Separately say **"Plan the takeaway, story flow, and explanatory photos or
+   diagrams for MECH-01 from those records. Identify available sources and
+   missing assets; don't edit publishing content yet."** Choose the approach
+   before requesting layout changes.
+3. Then say **"Update MECH-01 using the selected story and visual plan, and build
+   the preview. Keep agreed typography and margins; label missing evidence."**
+4. Open `build\portfolio.pdf` or download the **Portfolio PDF** Actions artifact
    after the publishing-source changes are pushed. Check both the page and its facts.
-4. Say **"Review MECH-01 once using the review guide; report actions, don't edit."**
+5. Say **"Review MECH-01 once using the review guide, including story flow and
+   visual explanations; report actions, don't edit."**
    Choose which findings to address before asking for a focused recheck.
 
 These are requests to an agent, not special commands or an unattended service.
 Record intake alone never changes publishing copy. A reviewer does not rewrite it.
 No student-usability trial has been conducted yet.
 
+The [busy-reader standard](editorial-guide.md#design-for-a-busy-reader) guides
+planning, drafting, and review: a strong story, clear flow, and useful pictures
+and diagrams should make the portfolio easy to consume. This is not an automatic
+content-quality check. Missing photos or technical evidence still need human
+input; guidance changes alone do not automatically revise the PDF.
+
 ## What is ready
 
-`main.typ` currently assembles one selected mechanical story, **MECH-01**, from
-`content/mechanical.typ`: strategy, first-MVP choices, and component iterations.
+`main.typ` currently assembles one selected mechanical story, **MECH-01**, as
+a three-page draft from `content/mechanical.typ`:
+page 1 explains the first-MVP choice; page 2 pairs the hood print-orientation
+iterations with the final counter-roller; page 3 gives the other component
+iterations and next validation room to read clearly. This is permission to
+expand the draft, not factual or publishing approval.
 Its records are linked in the [story register](page-plan.md#turn-ideas-into-stories)
 and identified in Typst source comments. Outcomes are team-reported, not verified.
 `content/programming.typ` and `content/outreach.typ` remain unused sample prompts.
@@ -53,11 +68,12 @@ Markdown conversion is not part of this prototype.
 
 The mechanical story is a real-content draft, not approved publishing copy.
 The remaining sample files are writing prompts, not team accomplishments.
-The green palette,
-11-point body text, and page plan are provisional design choices. US Letter is
+The shared styling now uses the supplied team branding and portfolio example;
+see [Visual styling](#visual-styling). The layout and page plan remain drafts.
+US Letter is
 a permitted page size under the referenced BIOBUZZ rules, but this prototype is
-not an event-ready submission. Supply the team number, completed identification,
-logo/colors, approved photos, and actual evidence, and review all
+not an event-ready submission. Add a dedicated identification cover, approved
+logo, photos, and actual evidence, and review all
 [submission requirements](../requirements/biobuzz-2026-2027/portfolio-rules.md)
 before preparing an event edition.
 
@@ -86,19 +102,78 @@ Direct compilation:
 
 ```powershell
 New-Item -ItemType Directory -Force doc\team\portfolio\build | Out-Null
-typst compile --root doc\team\portfolio --ignore-system-fonts doc\team\portfolio\main.typ doc\team\portfolio\build\portfolio.pdf
+typst compile --root doc\team\portfolio --ignore-system-fonts --font-path doc\team\portfolio\fonts doc\team\portfolio\main.typ doc\team\portfolio\build\portfolio.pdf
 ```
 
 Open `doc\team\portfolio\build\portfolio.pdf` in your PDF viewer. For continuous
 rebuilds while editing, run:
 
 ```powershell
-typst watch --root doc\team\portfolio --ignore-system-fonts doc\team\portfolio\main.typ doc\team\portfolio\build\portfolio.pdf
+typst watch --root doc\team\portfolio --ignore-system-fonts --font-path doc\team\portfolio\fonts doc\team\portfolio\main.typ doc\team\portfolio\build\portfolio.pdf
 ```
 
-Stop the watcher with Ctrl+C. The template uses Typst's embedded Libertinus Serif
-font; ignoring system fonts keeps local and CI layout consistent. It has no
+Stop the watcher with Ctrl+C. The template uses the bundled Space Grotesk
+fonts; ignoring system fonts keeps local and CI layout consistent. It has no
 external Typst packages. Generated files under `build` are ignored by Git.
+
+## Visual styling
+
+The November 24, 2026 formatting draft takes visual direction from the supplied
+**BioBuzz Portfolio 2026.pdf**, without copying its page allocations or treating
+its content as verified records:
+
+| Element | Shared setting |
+|---|---|
+| Primary color | Punisher Blue `#003683` |
+| Accent color | Light Blue `#0075C0` |
+| Supporting colors | Pale blue panels, dark body text, white backgrounds |
+| Font | Space Grotesk, regular and bold |
+| Type sizes | Title 28 pt; section 16 pt; subheading 12 pt; body 11 pt; captions, identification, and footer 10 pt |
+| Identification | The PUNISHERS / 30579 together at upper left, a separate blue page-number badge at upper right, and season in the footer |
+| Navigation | Subject badge separate from an explicitly labeled award connection; story themes appear in titles, not mixed keyword badges |
+| Components | Blue table headers, alternating row fills, rounded callouts, three-step flow diagrams, comparison columns, and captioned image panels |
+
+Sponsor-example colors are not used. The pale panel tint is a layout choice,
+not an additional supplied brand color. This is a styling draft for human
+feedback, not an exact reproduction of the example or an event-approved design.
+The mechanical records preserve the supplied explanations and their source
+status. The three-page mechanical draft now
+uses a zero-baseline chart of the recorded decision totals, a goal/choice flow,
+and approved photos of four hood iterations and the final counter-roller design
+on the same second page, with left-to-right explanations of the alternatives.
+The print-discovery account stays in captions centered beneath each relevant
+hood or pair. A decision bridge leads to the final photo, with its mechanism
+explanation vertically centered alongside it in a shared panel.
+It retains all five reported component examples and all eight decision weights.
+The chart and goal/choice flow are native Typst vectors, not drawings of
+unrecorded mechanism geometry. The hood photo and print-direction/thickness
+history are linked from the [mechanical record](../records/mechanical/README.md#hood-iterations-print-direction-and-thickness).
+Its layout crops background above/below the parts, keeping all four hoods visible;
+the record original and publishing copy retain the full image.
+The final-design photo is linked from the
+[shared-motor counter-roller record](../records/mechanical/README.md#final-hood-design-shared-motor-counter-roller)
+and shown uncropped beside the reported shared-motor, twice-speed explanation
+and qualitative result. The hood explanation explicitly distinguishes printing
+upright (horizontal layers, more backspin) from printing lying down (vertical
+layers, slightly less backspin, but not elimination).
+The four other component summaries now have a separate third page rather than
+being compressed beneath the photos.
+Intake photos are still needed; no images are invented or
+pulled from the example portfolio. Text sizes and margins are unchanged; heading spacing
+is more compact. This draft has not received a new formal review or human approval.
+Team narratives use a consistent first-person voice, including evidence
+limitations. Changing voice does not change the reported status of source claims.
+The subject badge says `Subject: Mechanical` on all three pages; the separate
+`Award connection: Think` label identifies the supported narrative connection,
+not an award assessment. See the [editorial guidance](editorial-guide.md#keep-the-teams-voice-consistent).
+No automatic detail-level selector or Markdown-to-PDF conversion is added.
+Do not delete content or shrink text to hold the earlier one-page trial layout.
+
+The unmodified regular/bold font files in `fonts` come from
+[Space Grotesk upstream revision `03507d0`](https://github.com/floriankarsten/space-grotesk/tree/03507d024a01282884232081fc6011c09ff4e849/fonts/ttf/static).
+They are redistributed under the bundled [SIL Open Font License](fonts/OFL.txt).
+Both the local helper and CI use these same files; no system-font installation
+or runtime font download is needed.
 
 ## Student contribution flow
 

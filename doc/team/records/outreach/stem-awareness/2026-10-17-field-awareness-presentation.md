@@ -1,7 +1,7 @@
-# Field Awareness presentation at Fargo FTC Learning Days
+# Localization 101 presentation at Fargo FTC Learning Days
 
 **Activity date:** October 17, 2026  
-**Student authors/contributors:** Student and mentor presenters; names not recorded  
+**Student authors/contributors:** Cooper (student presenter); Paul (mentor presenter)  
 **Primary category:** Outreach / STEM awareness  
 **Status:** Draft  
 **Related current-details page:** [STEM awareness overview](README.md)
@@ -21,18 +21,37 @@ Attendance was described as "probably"; these are approximate audience counts,
 not verified headcounts. No counting method or instructor/audience overlap
 was specified.
 
+In chat on December 11, 2026, the user supplied the presentation title,
+presenter names and roles, purpose, slide-deck use, and NDeavor location.
+No durable source link supplied.
+The user estimated approximately 20 coaches and mentors in the audience.
+This differs from the earlier estimate of 15 students and 5 coaches.
+Both accounts are retained pending clarification; neither is a verified headcount.
+
 ## Purpose and actions
 
-Students and a mentor presented Field Awareness, covering odometry and Pedro
-Pathing, to other FTC teams at Fargo FTC Learning Days. The source identifies
-NDSU and NDeavor as the hosts.
+Paul (mentor) and Cooper (student) gave a 30-minute presentation titled
+"Localization 101: Odometry, Localization and Pedro Pathing" at FTC Learning
+Days, hosted at NDeavor. The user described Learning Days as a gathering where
+local FTC teams learn and share information with one another.
+
+They used a slide deck to share lessons from the team's experience and encourage
+other teams to learn these tools, improve their autonomous OpModes, and build
+on the team's knowledge. The earlier source called the session "Field Awareness"
+and identified NDSU and NDeavor as hosts; the December account supplies the
+specific talk title and NDeavor location without resolving NDSU's role.
 
 ## Results and observations
 
 The presentation is reported as completed, lasting **30 minutes** with
-**2 instructors**. The estimated audience was **approximately 15 students and
-5 coaches**. Instructor identities and the student/mentor division of work
-have not yet been recorded.
+**2 presenters**, one student and one mentor. The December account estimates
+**approximately 20 coaches and mentors**; the earlier account estimates
+**15 students and 5 coaches**. Audience composition remains unresolved.
+
+The user described sharing experience with competing FTC teams as an example
+of Gracious Professionalism and helping others improve. This is the team's
+reported purpose and reflection, not evidence that attendees subsequently
+adopted the tools or improved their robots.
 
 Participating teams, audience feedback, and overlap with other sessions are
 not yet recorded. Do not treat these estimates as unique season-wide reach,
@@ -42,8 +61,10 @@ learning outcome is established by this entry.
 
 ## Supporting evidence and follow-up
 
-Slides, a recording, event listing, photos, and feedback have not yet been
-supplied. Useful follow-up is to capture what students taught, their preparation
-and contributions, and any documented audience response or later support.
+The slide deck was reportedly used but has not been supplied for inspection.
+A recording, event listing, photos, and feedback have not yet been supplied.
+Useful follow-up is to clarify audience composition, capture the presenters'
+individual preparation and contributions, and document audience response or
+later support.
 
 **Review:** Pending human review; outcomes remain reported.

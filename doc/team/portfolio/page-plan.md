@@ -17,6 +17,12 @@ Build an evidence-backed story of students' engineering journey, team developmen
 and community contribution. Use award language clearly when supported, without
 forcing every activity into an award or repeating the same evidence.
 
+**Reader-first priority:** Design for judges reading many portfolios before an
+event. Plan a clear takeaway, connected story, and explanatory pictures and
+diagrams, not just a page of compressed text. Follow the
+[busy-reader guidance](editorial-guide.md#design-for-a-busy-reader).
+This is a team editorial standard, not an official page or image quota.
+
 Plan for one identification cover and **at most 15 content pages**. Fifteen is
 a maximum, not a target to fill. Cover material does not count as award evidence.
 The page numbers below refer to content pages; physical PDF page numbers will
@@ -57,6 +63,13 @@ assigning a final page or implementing a layout. A story can support several
 criteria or use more than one page. Use a stable story ID independent of page
 number, so reallocation does not lose its evidence history.
 
+Use the main-claim field for the reader's takeaway and the visual/layout field
+for how to explain it. Before drafting or substantially revising a story, outline
+its reading sequence and identify proposed visual sources, captions, and missing
+assets using the editorial guide's planning fields. A proposed photo is not
+available evidence until supplied and checked; do not mark it ready by assumption.
+No new stories or page allocations are selected by this guidance.
+
 The first selected story is now in draft layout. Links to subject overviews
 are navigation aids, not proof of accomplishments:
 [mechanical](../records/mechanical/README.md),
@@ -67,7 +80,7 @@ are navigation aids, not proof of accomplishments:
 
 | Story ID and proposed title | Main claim to support | Source records and evidence status | Award/criterion IDs | Proposed page/space | Best visual or layout | Missing information and next human action | Planning state |
 |---|---|---|---|---|---|---|---|
-| MECH-01: Strategy into design | Compare first-MVP options, then iterate components in response to problems | [Matrix](../records/strategy/2026-09-26-first-mvp-design-matrix.md) (image transcribed; arithmetic checked); [component history](../records/mechanical/README.md#system-design-approach-and-component-iterations), [game strategy](../records/strategy/game-strategy.md), and [V1 status](../records/strategy/README.md#v1-mvp-requirements-and-status) (reported, not independently verified) | THINK-1A/B/C/D and THINK-2; manual 6.3.2, Table 6-3. Other MCI paths not selected | One-page trial, physical page 1 without cover; final slot within mechanical pages 8-10 remains provisional | Condensed choice matrix and component-iteration table; no invented mechanism diagram | Human accuracy review; student contributions; dates and before/after evidence for selected iterations. Do not treat this trial as event-ready | Draft layout |
+| MECH-01: Strategy into design | Focus the first MVP using explicit tradeoffs, then refine components in response to problems | [Matrix](../records/strategy/2026-09-26-first-mvp-design-matrix.md) (image transcribed; arithmetic checked); [component history](../records/mechanical/README.md#system-design-approach-and-component-iterations), [hood photo](../records/mechanical/README.md#hood-iterations-print-direction-and-thickness) and [final counter-roller photo](../records/mechanical/README.md#final-hood-design-shared-motor-counter-roller) (photos inspected and publication permitted; backspin outcomes reported), [game strategy](../records/strategy/game-strategy.md), and [V1 status](../records/strategy/README.md#v1-mvp-requirements-and-status) (reported, not independently verified) | THINK-1A/B/C/D and THINK-2; manual 6.3.2, Table 6-3. Other MCI paths not selected | User-authorized three-page draft, physical pages 1-3 without cover; final slot within mechanical pages 8-10 remains provisional | Page 1: goal/choice flow, weighted-total chart, weights and tradeoffs. Page 2: both hood/final-design photos, explicit upright/horizontal versus lying-down/vertical print explanation, shared-motor/twice-speed account. Page 3: other component iterations, learning and validation | Human accuracy review; intake photos; student contributions; dates and before/after evidence. Do not treat this draft as event-ready | Draft layout |
 
 Planning states are `Idea`, `Awaiting documentation`, `Ready to draft`,
 `Draft layout`, and `Human reviewed`. These are workflow states, not evidence
@@ -89,7 +102,7 @@ Use real records to develop these before expanding the full document:
 | Team-attribute story | Explain one supported Connect, Reach, or Sustain narrative | `content/outreach.typ` where appropriate; adapt or add content only after story selection |
 
 `content/mechanical.typ` now contains MECH-01, based on the supplied records.
-`main.typ` renders only this selected story for the first end-to-end trial.
+`main.typ` now renders only this selected story as a three-page reader-first draft.
 Programming and outreach files remain unused layout prompts, not selected stories.
 The trial's physical page 1 is not content page 1 of the final allocation above.
 For a Sustain or internal team-development story, select the right source records
@@ -105,9 +118,11 @@ every element or a numerical metric.
    marking gaps. Confirm provisional allocations and supporting award paths
    before treating them as a review baseline.
 2. Draft the three representative stories and use them to refine shared styling
-   and comparison, diagram, photo, and results layouts in `template.typ`.
+   and comparison, diagram, photo, and results layouts in `template.typ`. Plan
+   the takeaway, flow, and explanatory visuals before filling pages with prose.
 3. Review the rendered prototypes for accurate claims, clear award connections,
-   readability, and fit. Address human-selected findings, not unlimited redesigns.
+   readability, story flow, useful visuals, and fit. Address human-selected
+   findings, not unlimited redesigns.
 4. Add a dedicated identification cover once the team number, season/event details,
    and approved branding are supplied. Keep award evidence on content pages.
 5. Assemble selected stories in `main.typ` in the agreed order. Add content files
@@ -130,7 +145,50 @@ single-page MECH-01 draft with source traceability, honest evidence boundaries,
 and one review identifying human actions. The review does not select an MCI/TA
 path, approve event submission, require the other two prototypes, or trigger
 automatic rewrites. Keep existing typography and margins; no new styling standard
-has been approved. After the build, freeze the artifact identity for that review.
+was approved for that trial. After the build, freeze the artifact identity for
+that review.
+
+On November 24, 2026, the user requested a separate formatting update using the
+supplied team palette, Space Grotesk, and example portfolio. The shared template
+now applies that visual direction to the existing MECH-01 narrative, including
+team/page badges, blue table headers, and rounded callouts. Sponsor-example colors
+are excluded. That formatting-only version remained a one-page preview without a
+cover; no source record, evidence status, or prior scoped review result was changed.
+The [build instructions](README.md#visual-styling) document the styling draft.
+
+The user then explicitly requested a two-page draft applying the busy-reader
+guidance. Its reading sequence is strategy -> compared options -> accepted
+tradeoff -> reported component changes -> next validation. The story register
+above reflects that prototype allocation, not a change to the final season budget.
+The chart uses the recorded matrix totals and all eight weights; the flow diagrams
+summarize reported decisions, not unrecorded mechanism geometry. The initial
+two-page draft had no approved mechanism photos. The user subsequently supplied
+and approved a four-hood photo and explained the print-direction and thickness
+changes. Page 2 now uses that photo in place of the conceptual change diagram;
+the detailed source account and permission remain in the mechanical record.
+All four reportedly still produced backspin. The user then supplied the final
+counter-roller photo and clarified its gearing from the flywheel's motor and
+twice-speed operation. It appears on the same second page as the alternatives.
+The photo supports assembly appearance, not measured backspin elimination.
+Intake photos and dated tests remain open needs. Body sizes and margins remain unchanged.
+This is a new draft, not a recheck or extension of the earlier one-page review.
+
+The user subsequently clarified that printing upright left horizontal layers
+that increased backspin, while printing lying down produced vertical layers
+and a slight improvement, not elimination. The mechanical record preserves this
+clarification. The user authorized three pages rather than sacrificing layout
+quality: both photos remain on page 2, and the other iterations and next steps
+move to page 3. This updates the current prototype allocation, not the season
+budget or earlier frozen review. Font sizes and margins are unchanged.
+
+The next user-directed layout revision groups the print discovery entirely
+under the hood photo: captions are centered beneath the first hood, second
+hood, and final pair. A short decision bridge connects persistent backspin to
+the powered roller. The final photo and vertically centered explanation share
+a panel, with a concise qualitative-result limitation beside the claim.
+Internal photo-position cautions remain in the records rather than appearing
+as judge-facing commentary; the AI credit stays separate. The three-page
+allocation and evidence status are unchanged.
 
 Before a final edition, humans must confirm the page/story allocation, supporting
 award paths, layout/readability standards, event instructions, and remaining

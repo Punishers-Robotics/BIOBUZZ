@@ -14,9 +14,10 @@ if ($version -notmatch '^typst 0\.15\.1(?:\s|$)') {
 $outputDirectory = Join-Path $PSScriptRoot 'build'
 $inputFile = Join-Path $PSScriptRoot 'main.typ'
 $outputFile = Join-Path $outputDirectory 'portfolio.pdf'
+$fontDirectory = Join-Path $PSScriptRoot 'fonts'
 New-Item -ItemType Directory -Force -Path $outputDirectory | Out-Null
 
-& $TypstPath compile --root $PSScriptRoot --ignore-system-fonts $inputFile $outputFile
+& $TypstPath compile --root $PSScriptRoot --ignore-system-fonts --font-path $fontDirectory $inputFile $outputFile
 if ($LASTEXITCODE -ne 0) {
     throw "Portfolio build failed (exit $LASTEXITCODE). Any previous PDF is stale."
 }

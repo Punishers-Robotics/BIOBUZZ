@@ -14,25 +14,35 @@ Update this page with the current picture. Add dated records beside it using the
 
 ## Goals, audiences, and current activities
 
-Not yet recorded. Describe learning objectives, intended audiences, partners,
-and what students plan, present, or teach.
+Draft reported objective for the two FTC Learning Days presentations: share
+experience with other local FTC teams, including competition peers, so they can
+build on the team's learning. The December 11, 2026 account identifies NDeavor
+as the location. The team describes this knowledge sharing as Gracious
+Professionalism; subsequent adoption or improvement has not been established.
+Broader outreach objectives and ongoing commitments are not yet recorded.
 
 ## Results, feedback, and supporting records
 
-Draft activities reported in the supplied season-accomplishments summary:
+Draft activities reported in the season-accomplishments summary and follow-up
+chat, including additional presentation details supplied December 11, 2026:
 
-- [October 17: Field Awareness presentation](2026-10-17-field-awareness-presentation.md)
-  at Fargo FTC Learning Days: 30 minutes, 2 instructors, and an estimated
-  audience of approximately 15 students and 5 coaches.
+- [October 17: Localization 101](2026-10-17-field-awareness-presentation.md)
+  at FTC Learning Days at NDeavor: Paul (mentor) and Cooper (student),
+  30 minutes, sharing odometry, localization, and Pedro Pathing lessons using
+  a slide deck. Latest audience estimate: approximately 20 coaches and mentors;
+  the earlier 15-student/5-coach estimate differs and remains unresolved.
 - [November 14: 3D Printing Tips & Tricks](2026-11-14-3d-printing-presentation.md)
-  at Fargo FTC Learning Days: 30 minutes, 2 instructors, and an estimated
-  audience of approximately 20 students and 5 coaches.
+  at FTC Learning Days at NDeavor: Clark and Cooper (students), 30 minutes,
+  covering materials, print orientation, nozzle choices, safety, print success,
+  and rapid iteration. Latest audience estimate: roughly 25+ students and
+  coaches; the earlier estimate was 20 students and 5 coaches.
 - [November 14: coach media interview and robot demonstration](2026-11-14-ndeavor-media-interview.md)
   about NDeavor's equipment support.
 
-The presentations were reported as hosted by NDSU and NDeavor. Session durations
-and instructor counts are reported; audience counts are estimates supplied in
-follow-up chat on November 23, 2026. Overlap between audiences or with instructors
+The earlier source identifies NDSU and NDeavor as hosts; the December account
+specifies the NDeavor location without resolving NDSU's role. Session durations
+and presenter contributions are reported; audience estimates and their source
+history remain in the separate dated records. Overlap between audiences or with instructors
 is unknown, so these are not unique-reach totals. Feedback and public media
 evidence have not yet been supplied.
 These entries do not establish measured awareness, learning, or recruitment.

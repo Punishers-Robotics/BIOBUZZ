@@ -13,14 +13,26 @@ Update this page with the current picture. Add dated records beside it using the
 
 ## Community needs and current activities
 
-Not yet recorded. Explain the need, how it was identified, approved partners,
-and students' responsibilities. Distinguish planned activities from completed work.
+Draft reported activity: a December 9, 2026 visit to Sanford Children's Hospital
+combined a robot demonstration, story, craft, and supplies for children present
+and future patients. How the need was identified, visit arrangements, and
+individual students' responsibilities have not yet been recorded.
 
 ## Outcomes and supporting records
 
-Not yet recorded. Link dated activities, delivered service, units and collection
-methods, partner feedback, and limitations. Separate volunteer time from outcomes;
-do not infer beneficiaries or impact without evidence. Protect recipients' privacy.
+- [December 9: Sanford Children's Hospital visit](2026-12-09-sanford-childrens-hospital-visit.md)
+  records a robot demonstration, story, and craft with two young children.
+  Reported attendance was two patients, three siblings, three parents, one
+  grandparent, and nursing staff whose number was not supplied.
+  The team left 10 STEM kits, 10 gift bags for older children, and 10 gift bags
+  for younger children for future use.
+  The one-hour visit included 5 mentors or coaches, 6 students, and 2 robotics
+  grandparents in the team party, separate from the recipient-family counts.
+
+The record is draft and reported, not independently verified. Craft participants
+are not additional attendees; supplies left are not confirmed future recipients.
+Individual student contributions and feedback remain open. No identifying patient
+information or medical details are retained.
 
 ## Next steps and open questions
 

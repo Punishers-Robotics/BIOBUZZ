@@ -30,7 +30,8 @@ Record any scope/version change and which earlier findings it affects.
 1. Inspect the rendered PDF and measure available submission properties.
 2. Check criterion coverage using physical PDF page numbers and source records.
 3. Check factual consistency, evidence provenance, and unresolved claims.
-4. Check whether award connections and supporting evidence are readable and findable.
+4. Check whether award connections and supporting evidence are readable and
+   findable, including the busy-reader checks below.
 5. Identify interview/demonstration follow-up and give humans actionable findings.
 
 If the rendered PDF cannot be inspected, report a source-only review and its
@@ -54,6 +55,43 @@ those separately with the human responsible for the event.
 Treat readability recommendations and agreed team standards separately from
 mandatory rules. Do not invent a font-size rule, claim a contrast measurement
 that was not performed, or waive official constraints as a stylistic preference.
+
+## Busy-reader checks
+
+Apply the [editorial guidance](editorial-guide.md#design-for-a-busy-reader)
+within the agreed review scope. These are team presentation standards, not new
+award criteria. Do not expand a single-story review into a full-edition review.
+
+Inspect the rendered PDF for:
+
+- **Takeaway:** Headings, the lead, visuals, and captions make the story's main
+  point findable without reading every paragraph.
+- **Flow:** Context precedes technical detail; choices connect to reasons,
+  evidence or reported observations, and learning. The reading order is clear.
+- **Visual explanation:** Photos and diagrams clarify difficult concepts where
+  useful, rather than merely decorating the page. Labels and captions explain
+  what to notice; charts/tables preserve relevant units and evidence limitations.
+- **Reading depth:** A skim reveals the story, and a closer read retains enough
+  reasoning and substantive evidence. Text, labels, and screenshots are legible
+  at normal reading size, without hunting through dense tables or repeated prose.
+- **Voice and labels:** Team narratives, captions, and callouts use a consistent
+  first-person voice without strengthening evidence claims. Subject navigation
+  stays separate from explicitly labeled award connections; story themes belong
+  in titles or headings, not mixed keyword badges.
+
+Report observed locations and specific obstacles, not "needs more pictures" or
+"make it exciting." Do not invent reading-time measurements or require a fixed
+image count, visual/text ratio, or one-page story. An unavailable photo or missing
+technical evidence goes to intake or a human, not repeated layout edits.
+
+Use `THINK-2` for relevant criterion findings; use stable team-standard IDs such
+as `TEAM-reader-flow` or `TEAM-visual-explanation` otherwise, explicitly labeled
+as team standards. For example, a closure condition might be "the supplied
+intake photo labels the wedge and ball path, with an adjacent caption explaining
+the intended transfer pattern." Missing test evidence remains separate.
+Use the existing priorities and action types; cosmetic preferences are not
+automatic blockers. Do not retroactively reopen a closed review solely because
+this guidance was added; record a human-approved scope change for a new cycle.
 
 ## Criterion coverage and evidence are separate
 

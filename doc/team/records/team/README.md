@@ -94,8 +94,15 @@ new students. Link reusable technical instructions from other areas.
 
 ## Growth and supporting evidence
 
-Not yet recorded. Link dated examples of skill development, leadership,
-student reflection, and knowledge transfer. Avoid unsupported growth claims.
+Draft reported activity:
+[December 3, 2026: John Deere Electronics field trip](2026-12-03-john-deere-electronics-visit.md).
+The team learned about embedded electronics, manufacturing equipment, and
+robotics-related opportunities. The account also describes a former FTC
+student's contribution to factory robotics as a connection for students.
+The one-hour visit lists 6 coaches/mentors and 6 students/family members;
+the separate student/family breakdown is not confirmed.
+Specific skill gains, subsequent application, and ongoing relationships have
+not been established; the record remains pending human review.
 
 ## Next work and open questions
 

@@ -84,8 +84,8 @@ receiving both at the same event.
 
 ## Current prototype status
 
-The one-story mechanical trial is not an event-ready portfolio. It has no
-dedicated cover or completed team identification. Its matrix and component story
+The three-page mechanical draft is not an event-ready portfolio. It has no
+dedicated cover; the shared page header identifies team 30579. Its matrix and component story
 are based on supplied records; performance claims remain reported. The page has
 an AI-assistance credit, but still needs human review. Two unused sample content
 files remain outside the assembled PDF.

@@ -37,6 +37,22 @@ Include the applicable checks from the guide; label official rules, published
 recommendations, and team preferences separately. Do not imply measurements
 were performed when they were not.
 
+## Reader experience: team presentation standards
+
+| Check | Pass / Fail / Not checked / Not applicable | Physical PDF page and observation | Specific obstacle or limitation |
+|---|---|---|---|
+| Main takeaway is easy to find | | | |
+| Story and reading order connect context, choices, support, and learning | | | |
+| Visuals explain concepts with readable labels and useful captions | | | |
+| Skim-level clarity retains reasoning and evidence for a closer read | | | |
+| Team voice is consistent; subject and award labels are separate and clear | | | |
+
+Apply only within the agreed scope and inspect the actual PDF; explain any
+`Not applicable`. Do not invent a reading-time result or an image quota.
+Route actionable gaps to the prioritized actions below using the existing
+finding IDs, priorities, and action types. Missing assets are not evidence of
+work performed. This section does not introduce an award score.
+
 ## Criterion-by-criterion coverage
 
 | Criterion ID and level | Physical PDF page / section | Source record | Covered / Partial / Missing / Not assessable | Evidence status | Reason or missing element |

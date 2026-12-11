@@ -46,7 +46,14 @@ Draft reported completed activities are indexed in
 and [mentoring](mentoring/README.md#activities-progress-and-supporting-records).
 The supplied season summary describes knowledge sharing at Fargo FTC Learning
 Days, a media interview about NDeavor support, and an FLL mentoring session.
+The [community-service overview](community-service/README.md#outcomes-and-supporting-records)
+also indexes the draft December 9, 2026 Sanford Children's Hospital visit:
+robot demonstration, story, craft, and STEM kits and gift bags left for future use.
 Ongoing partnership commitments and follow-up have not yet been recorded.
+The [fundraising overview](fundraising/README.md#results-and-supporting-records)
+indexes the draft November 10, 2026 honey fundraiser at Kiwanis, including
+student presentations and approximately $600 in reported sales, not confirmed
+net proceeds.
 
 ## Results, feedback, and evidence
 
