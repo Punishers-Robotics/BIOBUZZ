@@ -37,6 +37,13 @@ public class FieldPose {
     public static Pose leftShootingPose(){
         return getPoseForAlliance(new Pose(81, 16, Math.toRadians(270)));
     }
+    public static Pose cornerStart(){
+        return getPoseForAlliance(new Pose(130, 9, Math.toRadians(90)));
+    }
+
+    public static Pose cornerPark(){
+        return getPoseForAlliance(new Pose(130, 32, Math.toRadians(90)));
+    }
     public static Pose startLeftWallHiveDownPose(){
         return getPoseForAlliance(new Pose(81, 9, Math.toRadians(90)));
     }

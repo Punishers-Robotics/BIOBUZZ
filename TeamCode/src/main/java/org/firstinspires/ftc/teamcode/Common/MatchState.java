@@ -80,6 +80,8 @@ public class MatchState {
             startingPose = FieldPose.startRightWallHiveUpPose();
         else if (selectedStartingPosition == StartingPosition.LeftWallHiveDown)
             startingPose = FieldPose.startLeftWallHiveDownPose();
+        else if (selectedStartingPosition == StartingPosition.LeftCorner)
+            startingPose = FieldPose.cornerStart();
 
         // Intentionally do nothing for a selected start of StartFromCurrentPosition
         // This is set by the Auto routine via setStartingPose at the end of Auto.
