@@ -14,8 +14,12 @@ Keep students and mentors in this shared folder; label the audience in each reco
 
 ## Student recruitment
 
-Not yet recorded. Describe audiences, opportunities to participate, current
-activities, and follow-up responsibilities.
+Draft reported activity:
+[June 5, 2026 Midwest Kidfest](../stem-awareness/2026-06-05-midwest-kidfest.md).
+The team shared a booth with Central Cass FTC teams, showed robots, answered
+questions, and encouraged youth to get involved in FTC robotics. This was
+recruitment into FTC generally, not a confirmed BIOBUZZ-specific campaign.
+The primary record is in STEM awareness; do not duplicate its attendance or time.
 
 ## Mentor recruitment
 
@@ -27,6 +31,10 @@ expectations, and follow-up responsibilities.
 Not yet recorded. Link dated activities and approved aggregate counts.
 Distinguish people reached, inquiries, and confirmed new participants, separating
 students from mentors. Do not publish applicant lists or personal contact details.
+
+Midwest Kidfest's approximately 10,000 event attendees are not a recruitment
+reach count. Booth visits, inquiries, follow-up, and confirmed new participants
+are not yet recorded.
 
 ## Next steps and open questions
 

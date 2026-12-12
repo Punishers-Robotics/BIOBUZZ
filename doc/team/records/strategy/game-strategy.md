@@ -124,6 +124,22 @@ explaining how each objective led to a particular mechanism, algorithm, or test
 has not yet been supplied. Do not infer tested control behavior or match success
 from the fact that a planned capability aligns with the strategy.
 
+## Supporting photo: undated strategy discussion
+
+On December 12, 2026, the user supplied
+[a strategy-discussion photo](../assets/strategy/biobuzz-strategy-discussion.jpg).
+The image shows a group around a table, a BIOBUZZ scoring sheet on a monitor,
+and ranking-point notes on a whiteboard. Its subject matter supports filing it
+with game strategy; the meeting date, participant identities, and decisions
+adopted in that discussion were not supplied. It is not attributed to the
+September 26 MVP matrix meeting or the Localization 101 presentation.
+
+The photo does not independently validate the numerical rule interpretations,
+strategy adoption, or outcomes described above. See
+[photo provenance and handling](../assets/README.md#additional-photos-supplied-december-12-2026).
+It remains in the source records rather than being added to an unselected
+portfolio story.
+
 ## Follow-up and review
 
 Useful next evidence includes current BIOBUZZ rule references, student

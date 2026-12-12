@@ -45,7 +45,15 @@ program, new FIRST recruitment, or unique season-wide reach.
 
 ## Supporting evidence and follow-up
 
-Approved aggregate attendance evidence, lesson materials, photos, feedback,
+Three photos supplied December 12, 2026, with this event association confirmed
+by the user: [robot discussion](../../assets/outreach/mentoring/2026-11-17-fll-mentoring-01.jpg),
+[presentation at the Fire Station](../../assets/outreach/mentoring/2026-11-17-fll-mentoring-02.jpg),
+and [team display and refreshments](../../assets/outreach/mentoring/2026-11-17-fll-mentoring-03.jpg).
+They support the visible presentation/display scenes, not independently verified
+learner counts or outcomes. Photo 2 is selected for the portfolio's mentoring
+section. See [photo provenance and handling](../../assets/README.md#photos-supplied-december-12-2026).
+
+Approved aggregate attendance evidence, lesson materials, feedback,
 mentor roles, and follow-up plans have not yet been supplied. Avoid storing
 student participant lists or private contact details in the repository.
 

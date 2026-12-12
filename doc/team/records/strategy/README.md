@@ -118,6 +118,10 @@ and distinguishes qualification ranking-point priorities from playoff scoring.
 Its historical claims and ranking-point rule details have not been independently
 verified.
 
+An [undated strategy-discussion photo](game-strategy.md#supporting-photo-undated-strategy-discussion)
+was supplied December 12, 2026. It shows scoring/ranking-point discussion
+material, not independently verified rules, an adopted decision, or match results.
+
 Reported BIOBUZZ priorities are to maximize hive tips, especially in autonomous;
 largely ignore flowers except to empty them in autonomous; and leave/park.
 The [first-MVP matrix](2026-09-26-first-mvp-design-matrix.md) and iteration plan

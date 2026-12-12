@@ -73,6 +73,13 @@ Do not treat the donation as honey sales or add the two reports' totals together
 
 ## Received support not yet posted
 
+Photo evidence added December 12, 2026:
+[American Crystal Sugar presentation](../../assets/outreach/fundraising/american-crystal-sugar-presentation.jpg).
+The user associated this image with the donation and requested portfolio use.
+It visibly shows a presentation check for $2,500; it does not independently
+establish a cash deposit, accounting posting, or presentation date.
+See [photo provenance and handling](../../assets/README.md#photos-supplied-december-12-2026).
+
 The user reports **$2,500 from American Crystal Sugar**, not shown in the
 organization-donation report. In clarification, the user confirmed that
 **payment has been received and the accounting entry is pending**, rather than

@@ -95,6 +95,14 @@ new students. Link reusable technical instructions from other areas.
 ## Growth and supporting evidence
 
 Draft reported activity:
+[September 24, 2026: Sperry Apiaries visit](2026-09-24-sperry-apiaries-visit.md)
+in Kindred. Cooper, Abby, and Seth (students) and Audrey and Gwen (mentors)
+attended an approximately one-hour facility tour, learning about bees and
+harvesting in connection with BIOBUZZ. The group discussed possible engineering
+help to prevent hive theft; no adopted project or delivered solution has been
+reported.
+
+Draft reported activity:
 [December 3, 2026: John Deere Electronics field trip](2026-12-03-john-deere-electronics-visit.md).
 The team learned about embedded electronics, manufacturing equipment, and
 robotics-related opportunities. The account also describes a former FTC

@@ -62,7 +62,18 @@ learning outcome is established by this entry.
 ## Supporting evidence and follow-up
 
 The slide deck was reportedly used but has not been supplied for inspection.
-A recording, event listing, photos, and feedback have not yet been supplied.
+On December 12, 2026, the user supplied three presentation photos:
+[two presenters and an overview slide](../../assets/outreach/stem-awareness/2026-10-17-localization-01.jpg),
+[the concepts slide](../../assets/outreach/stem-awareness/2026-10-17-localization-02.jpg),
+and [a tuning slide](../../assets/outreach/stem-awareness/2026-10-17-localization-03.jpg).
+Their visible slide content supports association with Localization 101; capture
+dates and pictured identities were not independently established. The first
+photo is selected for the portfolio. These views support the presentation scene
+and slide topics, not a complete slide-deck inspection, attendance estimates, or
+attendee learning. See
+[photo provenance and handling](../../assets/README.md#additional-photos-supplied-december-12-2026).
+
+A recording, event listing, and feedback have not yet been supplied.
 Useful follow-up is to clarify audience composition, capture the presenters'
 individual preparation and contributions, and document audience response or
 later support.

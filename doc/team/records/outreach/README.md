@@ -41,6 +41,11 @@ Not yet recorded. Explain whom we want to reach, their needs, and our objectives
 
 ## Current activities and partnerships
 
+The draft [June 5, 2026 Midwest Kidfest record](stem-awareness/2026-06-05-midwest-kidfest.md)
+describes a shared booth with Central Cass FTC teams for robot demonstrations,
+questions, awareness, and youth recruitment into FTC. The event's estimated
+10,000 attendees are not a count of booth reach or recruits.
+
 Draft reported completed activities are indexed in
 [STEM awareness](stem-awareness/README.md#results-feedback-and-supporting-records)
 and [mentoring](mentoring/README.md#activities-progress-and-supporting-records).

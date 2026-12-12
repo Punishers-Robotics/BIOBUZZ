@@ -11,7 +11,8 @@
 
 User-supplied account in chat on December 11, 2026; no durable source link
 supplied. Activities, attendance, and donated supplies are reported, not
-independently verified. No photos, inventory, or hospital feedback were supplied.
+independently verified. No photos, inventory, or hospital feedback were supplied
+with the initial account. A group photo was added December 12; see below.
 Only aggregate recipient information is retained; no patient identities or
 medical details are recorded.
 In follow-up chat on December 11, 2026, the user supplied the one-hour duration
@@ -77,6 +78,14 @@ feedback have not yet been recorded. No measured learning or other impact is
 established by this account.
 
 ## Supporting evidence and follow-up
+
+On December 12, 2026, the user supplied
+[a group-and-robot photo](../../assets/outreach/community-service/2026-12-09-sanford-group.jpg)
+and confirmed this visit as its event. It is selected for the portfolio's
+community section. The image supports the visible group/robot scene, not the
+recipient counts or distribution of supplies. No person is identified as a
+patient from the image. See
+[photo provenance and handling](../../assets/README.md#photos-supplied-december-12-2026).
 
 Useful follow-up includes students' preparation and roles,
 the story and craft used, STEM-kit contents, and any approved aggregate hospital

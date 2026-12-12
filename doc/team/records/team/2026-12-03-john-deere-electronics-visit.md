@@ -64,8 +64,15 @@ professional relationship, or follow-up opportunity is established by this recor
 
 ## Supporting evidence and next steps
 
-The supplied screenshot is the source summary; no tour materials, approved
-photos, student reflections, or host feedback have been supplied.
+The supplied screenshot is the source summary. On December 12, 2026, the user
+supplied [a group photo](../assets/team/2026-12-03-john-deere-group.jpg) and
+confirmed its association with the John Deere visit. It supports the visible
+group scene, not a complete attendance roster or the factory-design claim.
+See [photo provenance and handling](../assets/README.md#photos-supplied-december-12-2026).
+This image remains with the team-learning record; this story is not currently
+allocated in the portfolio.
+
+Tour materials, student reflections, and host feedback have not been supplied.
 Useful follow-up includes the student/family attendance breakdown,
 specific examples students learned, and any later application or agreed follow-up.
 These are documentation gaps, not assigned tasks or confirmed commitments.

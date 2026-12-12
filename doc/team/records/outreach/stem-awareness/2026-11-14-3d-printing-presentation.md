@@ -62,7 +62,16 @@ people reached without knowing whether the same people attended both.
 
 ## Supporting evidence and follow-up
 
-Slides, a recording, photos, and feedback have not yet been supplied.
+Four photos supplied December 12, 2026, associated with this presentation by the
+user: [part demonstration](../../assets/outreach/stem-awareness/2026-11-14-3d-printing-01.jpg),
+[presenters and slides](../../assets/outreach/stem-awareness/2026-11-14-3d-printing-02.jpg),
+[materials example](../../assets/outreach/stem-awareness/2026-11-14-3d-printing-03.jpg),
+and [room view](../../assets/outreach/stem-awareness/2026-11-14-3d-printing-04.jpg).
+They show presentation scenes and example slides, not a verified audience count
+or subsequent learning. Photo 2 is selected for the portfolio's 3D-printing
+section. See [photo provenance and handling](../../assets/README.md#photos-supplied-december-12-2026).
+
+A standalone slide deck, recording, and feedback have not yet been supplied.
 Useful follow-up is to capture examples students taught and any documented
 application of that advice by other teams.
 

@@ -26,11 +26,19 @@ Broader outreach objectives and ongoing commitments are not yet recorded.
 Draft activities reported in the season-accomplishments summary and follow-up
 chat, including additional presentation details supplied December 11, 2026:
 
+- [June 5: Midwest Kidfest](2026-06-05-midwest-kidfest.md):
+  shared booth with Central Cass FTC teams, robot demonstrations, questions,
+  and encouragement for youth to join FTC. The source lists 12 participant
+  shifts totaling 61.25 reported person-hours: 7 team students contributed
+  36.5 hours and 5 mentors contributed 24.75 hours. About 10,000 attended the overall
+  event; direct booth reach and recruitment outcomes are unknown.
 - [October 17: Localization 101](2026-10-17-field-awareness-presentation.md)
   at FTC Learning Days at NDeavor: Paul (mentor) and Cooper (student),
   30 minutes, sharing odometry, localization, and Pedro Pathing lessons using
   a slide deck. Latest audience estimate: approximately 20 coaches and mentors;
   the earlier 15-student/5-coach estimate differs and remains unresolved.
+  Three presentation photos were added December 12, associated by their visible
+  localization/Pedro Pathing slides; they do not resolve the audience estimates.
 - [November 14: 3D Printing Tips & Tricks](2026-11-14-3d-printing-presentation.md)
   at FTC Learning Days at NDeavor: Clark and Cooper (students), 30 minutes,
   covering materials, print orientation, nozzle choices, safety, print success,
