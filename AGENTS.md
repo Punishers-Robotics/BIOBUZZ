@@ -56,6 +56,31 @@ Keep the page plan current when humans select stories or change allocations.
 Its provisional budget is a roadmap, not a mandate to generate 15 content pages
 or a confirmed review scope.
 
+For every portfolio generation, apply the editorial guide's generation rules:
+keep follow-ups, incomplete-item lists, and asset requests out of reader-facing
+pages; retain honest claim boundaries without turning them into team TODOs.
+This includes bookkeeping/reconciliation status and report-completeness
+commentary, even when phrased as "received, not yet posted" or "report scope."
+Keep those details in records and internal planning; use dated, accurately
+labeled snapshots or omit a claim rather than publishing an accounting work queue.
+Use the shared approved margins and descriptive, unnumbered topic/subsection
+headings and supporting points. Keep page/team numbers and factual numbers.
+Logo topic markers are an experiment, not an approved generation rule; keep
+logo-bullet trials separate from the default portfolio until explicitly adopted.
+Use 0.25-inch shared side margins and visible neutral `PHOTO` placeholders,
+not missing-asset requests. Use the upper-right orange
+`PUNISHERS #30579 | page` banner with black lettering, award connection
+directly underneath, and story title/main thought upper left without Subject
+badges. Align the page title's top with the orange banner in the shared header
+row, without an extra title band or heading space above it. Leave 7 points
+between the banner and award line and at least 12 visible points before body content;
+use a 0.90-inch body top margin and 0.70-inch bottom margin.
+Top-align adjacent photos and narratives; left-align prose, and center captions
+within the actual image width with a consistent 6-point gap. Preserve image
+aspect ratios without empty fitting-box padding; use consistent 16-point
+photo/text gutters. Apply these rules across outreach and mechanical layouts.
+Other orange placements require human direction.
+
 ## Portfolio review
 
 For requests to review a portfolio, follow

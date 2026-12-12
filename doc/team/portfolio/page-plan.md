@@ -17,6 +17,65 @@ Build an evidence-backed story of students' engineering journey, team developmen
 and community contribution. Use award language clearly when supported, without
 forcing every activity into an award or repeating the same evidence.
 
+**Generation rules updated December 12, 2026:** Apply the
+[standing editorial rules](editorial-guide.md#apply-these-rules-on-every-generation)
+to every generated edition. Missing information, follow-ups, and asset requests
+in this register are internal planning, not portfolio points. Earlier draft
+descriptions of visible photo requests or documentation-priority panels do not
+override this rule. Show reserved photo space with pale-blue bordered boxes
+labeled only `PHOTO`, not requests or missing-item notes.
+Use 0.25-inch side margins shared by body/header/footer, a 0.90-inch
+body top margin, a 0.70-inch bottom margin, and 16-point photo/text gutters.
+Use unnumbered topic/subsection headings and supporting points; keep page/team
+numbers and factual numbers. Orange text `#ff9900` and highlight
+`#ffbd59` are available only for placements explicitly selected by a human.
+The subsequent user-directed header revision selects highlight orange for the
+upper-right `PUNISHERS #30579 | page` banner with black lettering and the award connection directly
+below it. Story titles and main thoughts remain upper left; Subject badges are
+removed. Other orange placements remain opt-in.
+The regenerated six-page preview applies these rules, removes visible asset
+requests and documentation TODOs, and restores visible neutral photo placeholders.
+Source gaps
+remain in this register and the records; no factual review is implied.
+
+An earlier December 12 formatting revision raises each title into the shared
+header row, top-aligned with the orange banner. It removes the former
+body-title band and heading space above the title without changing margins,
+font sizes, or the footer. The main thought follows immediately below.
+The user also identified the fundraising "Received, not yet posted" /
+"Report scope" block as internal team work, not publishing content. It is
+removed from the PDF; accounting status, report filters, and reconciliation
+needs remain in the fundraising source record and this register. The dated
+snapshot tables remain unchanged, and the American Crystal Sugar caption
+identifies additional donor support without combining unreconciled figures.
+This supersedes earlier layout notes that called for visible accounting caveats.
+
+The subsequent spacing/alignment revision keeps the title raised while allowing
+7 points from the banner to the award line and at least 12 visible points from
+the header to the body. The larger body top margin provides clearance, not a new blank band
+above the title. All adjacent photo/narrative blocks now top-align, including
+the mechanical counter-roller explanation. Standard photo captions center in
+the actual image width with a 6-point gap, without invisible letterbox padding.
+The hood comparison retains its part-aligned labels and leaders. These rules
+supersede earlier vertical-centering and tighter-header instructions.
+
+The current user-directed revision removes subtopic numbering across the preview,
+so Recruitment through Fundraising no longer read as a cross-page sequence.
+This is the standing rule. The user separately requested an exploratory
+logo-as-bullet treatment, without adopting it. A separate six-page comparison
+adds a gloves-only extract of the supplied logo beside level-two topic headings
+using the opt-in `experiments\glove-markers.typ` entry point. At the user's request, the letters, team number,
+and rings are removed from the reusable transparent PNG; the original gloves
+and laces are preserved. All markers use the larger Community/Fundraising size
+selected by the team, rather than varying with each subtitle's letter shapes.
+The glove bodies top-align with the subtitle letters; strings extend above the
+text and do not count toward the glove-body height.
+This remains an experiment; the normal template stays
+logo-free. No story order, allocation, claim, or source-record status changes.
+The user requested saving this image work for a later decision: the transparent
+glove asset and experimental entry point are tracked, while generated PDFs and
+renders stay under ignored `build`. The portfolio README includes its rebuild command.
+
 **Reader-first priority:** Design for judges reading many portfolios before an
 event. Plan a clear takeaway, connected story, and explanatory pictures and
 diagrams, not just a page of compressed text. Follow the
@@ -34,7 +93,7 @@ include the cover. Final positions may change as evidence and layout develop.
 |---|---|---|---|
 | Cover | Separate | Team number, season/event identification, and approved branding | Identification only; no exclusive award evidence |
 | 1 | 1 page | Team introduction, season objectives, and student contributions | Inspire |
-| 2-4 | 3 pages | Outreach strategy, recruitment, STEM relationships, and supported outcomes | Reach, Connect |
+| 2-4 | 3 pages | Recruitment, mentoring, STEM awareness, community, then fundraising; supported objectives, contributions, and outcomes | Reach, Connect; Inspire values and Sustain funding context |
 | 5-6 | 2 pages | Sustainability, progress tracking, leadership development, and organizational risk management | Sustain, Inspire |
 | 7 | 1 page | Whole-robot overview and design aligned with game strategy | Design |
 | 8-10 | 3 pages | Mechanical alternatives, iterations, tests, calculations where relevant, and applied learning | Think, Innovate, Design |
@@ -70,7 +129,7 @@ assets using the editorial guide's planning fields. A proposed photo is not
 available evidence until supplied and checked; do not mark it ready by assumption.
 No new stories or page allocations are selected by this guidance.
 
-The first selected story is now in draft layout. Links to subject overviews
+The selected mechanical and outreach stories are now in draft layout. Links to subject overviews
 are navigation aids, not proof of accomplishments:
 [mechanical](../records/mechanical/README.md),
 [programming](../records/programming/README.md),
@@ -80,7 +139,12 @@ are navigation aids, not proof of accomplishments:
 
 | Story ID and proposed title | Main claim to support | Source records and evidence status | Award/criterion IDs | Proposed page/space | Best visual or layout | Missing information and next human action | Planning state |
 |---|---|---|---|---|---|---|---|
-| MECH-01: Strategy into design | Focus the first MVP using explicit tradeoffs, then refine components in response to problems | [Matrix](../records/strategy/2026-09-26-first-mvp-design-matrix.md) (image transcribed; arithmetic checked); [component history](../records/mechanical/README.md#system-design-approach-and-component-iterations), [hood photo](../records/mechanical/README.md#hood-iterations-print-direction-and-thickness) and [final counter-roller photo](../records/mechanical/README.md#final-hood-design-shared-motor-counter-roller) (photos inspected and publication permitted; backspin outcomes reported), [game strategy](../records/strategy/game-strategy.md), and [V1 status](../records/strategy/README.md#v1-mvp-requirements-and-status) (reported, not independently verified) | THINK-1A/B/C/D and THINK-2; manual 6.3.2, Table 6-3. Other MCI paths not selected | User-authorized three-page draft, physical pages 1-3 without cover; final slot within mechanical pages 8-10 remains provisional | Page 1: goal/choice flow, weighted-total chart, weights and tradeoffs. Page 2: both hood/final-design photos, explicit upright/horizontal versus lying-down/vertical print explanation, shared-motor/twice-speed account. Page 3: other component iterations, learning and validation | Human accuracy review; intake photos; student contributions; dates and before/after evidence. Do not treat this draft as event-ready | Draft layout |
+| MECH-01: Strategy into design | Focus the first MVP using explicit tradeoffs, then refine components in response to problems | [Matrix](../records/strategy/2026-09-26-first-mvp-design-matrix.md) (image transcribed; arithmetic checked); [component history](../records/mechanical/README.md#system-design-approach-and-component-iterations), [hood photo](../records/mechanical/README.md#hood-iterations-print-direction-and-thickness) and [final counter-roller photo](../records/mechanical/README.md#final-hood-design-shared-motor-counter-roller) (photos inspected and publication permitted; backspin outcomes reported), [game strategy](../records/strategy/game-strategy.md), and [V1 status](../records/strategy/README.md#v1-mvp-requirements-and-status) (reported, not independently verified) | THINK-1A/B/C/D and THINK-2; manual 6.3.2, Table 6-3. Other MCI paths not selected | Three-page draft, now physical pages 4-6 after outreach; final slot within mechanical pages 8-10 remains provisional | Choice flow, weighted-total chart and tradeoffs; both hood/final-design photos; other iterations and validation. Mechanical content unchanged by outreach addition | Human accuracy review; intake photos; student contributions; dates and before/after evidence. Do not treat this draft as event-ready | Draft layout |
+| OUT-01: Recruitment | Introduce FTC to youth through a shared community booth | [Midwest Kidfest](../records/outreach/stem-awareness/2026-06-05-midwest-kidfest.md); reported, shift arithmetic checked, direct reach unknown | REA-1 / REA-3 context; 6.3.4, Table 6-5. No REA-2 result | First part of planned content page 2; preview physical page 1 | Student/mentor effort beside reserved booth-demonstration photo | Approved photo; direct interactions, follow-up, and actual recruitment evidence | Draft layout |
+| OUT-02: Mentoring | Combine programming instruction with hands-on FLL help | [November 17 session](../records/outreach/mentoring/2026-11-17-fll-programming-session.md); reported | CON-3; 6.3.3, Table 6-4. One session, not a sustained program | Second part of planned content page 2; preview physical page 1 | Learner/helper counts and session structure beside reserved mentoring photo | Approved photo; individual student roles, learner feedback, and continuity | Draft layout |
+| OUT-03: STEM awareness | Share practical technical experience with competition peers | [Localization](../records/outreach/stem-awareness/2026-10-17-field-awareness-presentation.md), [3D printing](../records/outreach/stem-awareness/2026-11-14-3d-printing-presentation.md), [media interview](../records/outreach/stem-awareness/2026-11-14-ndeavor-media-interview.md); reported; October audience composition unresolved | CON-3 / REA-3 context; 6.3.3 Table 6-4 / 6.3.4 Table 6-5. No REA-4 improvement process claimed | Planned content page 3; preview physical page 2 | Two teaching examples with equal photo/slide reservations; concise separate media note | Approved visuals/slides, October attendance clarification, attendee application, publication evidence | Draft layout |
+| OUT-04: Community | Bring robotics, reading, and craft activities to children and families; leave supplies for later use | [Hospital visit](../records/outreach/community-service/2026-12-09-sanford-childrens-hospital-visit.md); reported | Inspire values context, 6.3.1; not proof of INS-3 or an independent service award criterion | First part of planned content page 4; preview physical page 3 | Visit narrative beside reserved robot/kit photo; supplies distinguished from recipients | Hospital/participant photo permission; student responsibilities and approved feedback | Draft layout |
+| OUT-05: Fundraising | Students present and sell honey to support season funds; acknowledge organization support | [Kiwanis](../records/outreach/fundraising/2026-11-10-kiwanis-honey-fundraiser.md), [snapshot](../records/outreach/fundraising/2026-12-11-fundraising-snapshot.md); reported, report transcription/arithmetic checked, accounting incomplete | SUS-1 funding context; 6.3.5, Table 6-6. No SUS-2 review/tracking process demonstrated | Second part of planned content page 4; preview physical page 3 | Student-led sales narrative beside photo reservation; income-source table and included organization-donation breakdown | Approved photo; reconciled honey receipts, costs, reporting period/currency and pending donation entry | Draft layout |
 
 Planning states are `Idea`, `Awaiting documentation`, `Ready to draft`,
 `Draft layout`, and `Human reviewed`. These are workflow states, not evidence
@@ -102,8 +166,10 @@ Use real records to develop these before expanding the full document:
 | Team-attribute story | Explain one supported Connect, Reach, or Sustain narrative | `content/outreach.typ` where appropriate; adapt or add content only after story selection |
 
 `content/mechanical.typ` now contains MECH-01, based on the supplied records.
-`main.typ` now renders only this selected story as a three-page reader-first draft.
-Programming and outreach files remain unused layout prompts, not selected stories.
+`main.typ` now renders three outreach pages followed by the three-page mechanical
+story as a six-page working preview. `content/outreach.typ` contains OUT-01
+through OUT-05 in the user-selected order. Programming remains an unused layout
+prompt, not a selected story.
 The trial's physical page 1 is not content page 1 of the final allocation above.
 For a Sustain or internal team-development story, select the right source records
 rather than treating the outreach prototype as the only source.
@@ -111,6 +177,78 @@ rather than treating the outreach prototype as the only source.
 A useful narrative pattern is purpose, approach/alternatives, evidence/results,
 then learning or the next decision. Adapt it to the story; not every page needs
 every element or a numerical metric.
+
+## Outreach draft allocation: December 12, 2026
+
+Photo intake later on December 12 associates all twelve supplied images with
+their confirmed records; see the [asset register](../records/assets/README.md#photos-supplied-december-12-2026).
+An additional four-photo batch adds three Localization 101 views, associated by
+their visible slide content, and an undated strategy-discussion photo; see the
+[additional asset register](../records/assets/README.md#additional-photos-supplied-december-12-2026).
+Selected publishing images now show the FLL Fire Station presentation (OUT-02),
+the Localization 101 and 3D-printing presentations (OUT-03), the Sanford group and robot (OUT-04),
+and American Crystal Sugar's presentation check (OUT-05). Captions identify the
+actual scenes; the donation photo is explicitly captioned as separate donor
+support, not a Kiwanis event photo. Only Kidfest retains a neutral
+photo placeholder. Apiary and John Deere photos remain in team-learning records
+without adding unselected portfolio stories. The other photos remain linked
+alternatives rather than crowding every attachment into the PDF.
+The undated strategy photo remains with game-strategy records, without assigning
+it to the MVP matrix meeting or adding an unselected portfolio story.
+This photo update supersedes the earlier missing-asset descriptions below,
+but does not verify attendance, results, or accounting.
+
+The user selected this order: **Recruitment -> Mentoring -> STEM awareness ->
+Community -> Fundraising**, within the existing three-page outreach budget,
+with room for pictures coming later. This does not consume reserve pages or the
+two separate sustainability/leadership pages. The full-edition positions remain
+content pages 2-4, not the physical page numbers of this partial preview.
+
+| Outreach page | Reading sequence | Reserved visual space |
+|---|---|---|
+| 1 | Midwest Kidfest invitation into FTC, then the FLL programming session | Two side panels, each 2.05 by 1.65 inches |
+| 2 | Localization 101, then 3D Printing Tips & Tricks; brief media note | Two panels, each 1.75 inches high |
+| 3 | Hospital visit, then student-led honey sales and organization support | Two side panels, each 2.05 by 1.5 inches |
+
+These are intentional, visible draft reservations labeled `PHOTO`, not invented photos or
+claims that assets are available. Replace them with approved evidence and
+centered factual captions when supplied; reflow and inspect without shrinking
+the agreed typography. Hospital images need appropriate permissions; a
+robot/kit-only photo may avoid exposing recipients. Shared `photo-story` and
+`photo-reserve` helpers keep placement consistent without rendering asset
+requests. No event photos have been selected or approved by this draft.
+
+Emphasis follows the available evidence, not equal word counts for five awards:
+student-led technical sharing and hands-on help receive substantive space.
+Recruitment is an invitation, not proven recruitment success; REA-2 requires
+new teams, coaches, mentors, or volunteers and cannot be inferred from youth
+attendance. CON-3 examples do not supply CON-1's skill-development plan or
+CON-2's maintained professional relationships. Community service illustrates
+the team's values without forcing a separate award narrative.
+The finance note provides funding context, not a complete SUS-1 plan or SUS-2
+progress-review process. The later sustainability pages still need those records;
+do not repeat donation totals as additional money raised there.
+
+The October talk's conflicting audience breakdown is omitted from publishing
+copy rather than resolved by assumption; the pending clarification remains in
+records. The media note makes no broadcast/reach claim. Kidfest's event-wide
+10,000 is not direct reach; hospital supplies are not future recipient counts.
+The approximately $600 honey sales are not added to ledger totals, and the
+received-but-unposted $2,500 remains separate. These are brief claim-specific
+limits, not a substitute for the positive account of what students did.
+
+In the user-directed fundraising revision, paired tables replace the dense
+funding paragraph: one shows the four income categories and $19,121.69 report
+total; the other itemizes the $10,425 organization donations already included
+in that total. Microsoft entries are combined, not counted as separate sponsors.
+American Crystal Sugar's $2,500 stays outside both tables with its unposted
+status. Report-period and honey-reconciliation notes remain adjacent.
+The photo reservation and three-page outreach allocation are retained.
+
+The apiary and John Deere visits remain team-learning records and are not
+silently moved into this selected outreach section. No formal full-portfolio
+award review, factual approval, section freeze, or publication approval is
+performed by drafting these pages. Sources retain their existing status.
 
 ## Typst implementation sequence
 

@@ -81,15 +81,14 @@
     *Performance:* We rated Pollen 8, below the alternatives' 9 and 10.
 
     We gave reliability and serviceability the largest weights. Our matrix favors
-    the simpler first scope; we still need tests to establish reliability.
+    the simpler first scope; these ratings are not measured reliability.
   ]
 
   #v(6pt)
-  #text(weight: "bold", fill: brand.accent)[Next: improve the components within that scope.]
+  #text(weight: "bold", fill: brand.accent)[From scope to component iterations]
   #linebreak()
   #text(size: 10pt)[
-    Our review draft: we still need to document rating definitions and supporting
-    estimates. Prepared with GitHub Copilot assistance.
+    Prepared with GitHub Copilot assistance.
   ]
 ]
 
@@ -156,13 +155,11 @@
   #block(width: 100%, fill: brand.pale, inset: 12pt, radius: 5pt)[
     #grid(
       columns: (1.7in, 1fr),
-      gutter: 18pt,
-      align: horizon,
+      gutter: 16pt,
+      align: top,
       image(
         "/assets/hood-counter-roller.jpg",
         width: 1.7in,
-        height: 2.27in,
-        fit: "contain",
         alt: "Final assembly: textured counter-roller above the blue hood, with gears beside it and the flywheel below.",
       ),
       [
@@ -174,8 +171,7 @@
         #text(weight: "bold", fill: brand.accent)[Our observed result: no backspin.]
         #v(5pt)
         #text(size: 10pt)[
-          This is our qualitative observation; we have not yet recorded
-          measured results or test conditions.
+          This is our qualitative observation, not a measured backspin result.
         ]
       ],
     )
@@ -191,7 +187,7 @@
       *About 5-7 intake wedge pairs.*
 
       We printed different pairs to guide balls into a triangle pattern.
-      Our goal was consistent transfer; we still need to quantify consistency.
+      Our goal was consistent transfer.
     ],
     evidence-card("Replace an inconsistent design")[
       *Bevel gears to a familiar drivetrain.*
@@ -203,37 +199,29 @@
       *Adjust distances after cutting wood plates.*
 
       Our belts were too loose, so we changed their spacing.
-      We observed smoother operation; exact spacing and tension checks still
-      need to be documented.
+      We observed smoother operation.
     ],
     evidence-card("Refine flower emptying")[
       *5+ flower-emptier versions.*
 
       We varied thickness and angle to improve emptying and intake.
-      These were separate from our intake wedges; timing and success rates
-      still need to be recorded.
+      These were separate from our intake wedges.
     ],
   )
 
-  == Carry the learning into the next build
+  == Apply what we learned
   We adjusted geometry when fit or ball flow needed attention. When our drivetrain
   was inconsistent, we replaced the approach rather than continuing to refine it.
   Our shooter followed a similar pattern: changing print orientation helped, but
   persistent backspin led us to a powered counter-roller.
 
-  == Validate before moving to metal
-  We have completed our V1 capabilities in wood and plan more testing before
-  moving to metal. Completion is not yet a measured reliability result.
+  == A wood-built V1
+  We have completed our V1 capabilities in wood. This is a development milestone,
+  not a measured reliability result.
 
-  #evidence-card("Our next documentation priorities")[
-    Add dated before/after tests and their operating conditions; record student
-    contributions; add intake photos and the dimensions behind our changes.
-    These are next steps, not completed tests or assigned responsibilities.
-  ]
   #v(6pt)
   #text(size: 10pt)[
     Our counts are approximate and our observations qualitative.
-    We still need iteration dates, quantitative results, and test conditions.
     Prepared with GitHub Copilot assistance.
   ]
 ]

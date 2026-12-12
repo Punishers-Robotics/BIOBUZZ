@@ -34,7 +34,8 @@ Students do not need to edit Typst. In a repository-connected chat:
    missing assets; don't edit publishing content yet."** Choose the approach
    before requesting layout changes.
 3. Then say **"Update MECH-01 using the selected story and visual plan, and build
-   the preview. Keep agreed typography and margins; label missing evidence."**
+   the preview. Follow the generation rules; keep evidence gaps and follow-up
+   requests outside the portfolio."**
 4. Open `build\portfolio.pdf` or download the **Portfolio PDF** Actions artifact
    after the publishing-source changes are pushed. Check both the page and its facts.
 5. Say **"Review MECH-01 once using the review guide, including story flow and
@@ -50,24 +51,40 @@ planning, drafting, and review: a strong story, clear flow, and useful pictures
 and diagrams should make the portfolio easy to consume. This is not an automatic
 content-quality check. Missing photos or technical evidence still need human
 input; guidance changes alone do not automatically revise the PDF.
+Apply the [generation rules](editorial-guide.md#apply-these-rules-on-every-generation)
+on every build shared with readers: no visible team TODOs, bookkeeping-status
+blocks, report-completeness commentary, or asset requests;
+unnumbered topic/subsection headings and supporting points, raised titles,
+balanced approved margins, and the approved
+orange team/page banner. Further orange placements need human direction.
 
 ## What is ready
 
-`main.typ` currently assembles one selected mechanical story, **MECH-01**, as
-a three-page draft from `content/mechanical.typ`:
-page 1 explains the first-MVP choice; page 2 pairs the hood print-orientation
-iterations with the final counter-roller; page 3 gives the other component
-iterations and next validation room to read clearly. This is permission to
-expand the draft, not factual or publishing approval.
-Its records are linked in the [story register](page-plan.md#turn-ideas-into-stories)
+`main.typ` currently assembles a **six-page working preview**, without a cover:
+
+| Preview physical page | Content |
+|---|---|
+| 1 | Recruitment, then Mentoring (OUT-01 and OUT-02) |
+| 2 | STEM awareness (OUT-03) |
+| 3 | Community, then Fundraising (OUT-04 and OUT-05) |
+| 4-6 | MECH-01: MVP choice, hood/counter-roller discovery, then other component iterations |
+
+The new outreach draft uses the existing three-page allocation for eventual
+content pages 2-4; it does not add five separate pages or consume the separate
+sustainability allocation. The latest formatting pass also removes reader-facing
+documentation tasks from the mechanical copy without changing its reported
+results. Planned final page
+numbers are not these preview page numbers.
+Source records are linked in the [story register](page-plan.md#turn-ideas-into-stories)
 and identified in Typst source comments. Outcomes are team-reported, not verified.
-`content/programming.typ` and `content/outreach.typ` remain unused sample prompts.
+`content/outreach.typ` now contains real-content drafts with visible photo
+reservations. `content/programming.typ` remains an unused sample prompt.
 `template.typ` owns typography, colors, identification, captions, evidence cards,
 and comparison layouts. These are lightweight Typst files, **not Markdown**;
 Markdown conversion is not part of this prototype.
 
-The mechanical story is a real-content draft, not approved publishing copy.
-The remaining sample files are writing prompts, not team accomplishments.
+The outreach and mechanical stories are drafts, not approved publishing copy.
+The remaining programming sample is a writing prompt, not team accomplishments.
 The shared styling now uses the supplied team branding and portfolio example;
 see [Visual styling](#visual-styling). The layout and page plan remain drafts.
 US Letter is
@@ -118,20 +135,86 @@ external Typst packages. Generated files under `build` are ignored by Git.
 
 ## Visual styling
 
-The November 24, 2026 formatting draft takes visual direction from the supplied
+The formatting draft takes visual direction from the supplied
 **BioBuzz Portfolio 2026.pdf**, without copying its page allocations or treating
-its content as verified records:
+its content as verified records. The December 12 header uses the separately
+supplied orange team/page example:
 
 | Element | Shared setting |
 |---|---|
 | Primary color | Punisher Blue `#003683` |
 | Accent color | Light Blue `#0075C0` |
+| Orange colors | Highlight `#ffbd59` behind the team/page banner; text `#ff9900` reserved for future human-selected use |
 | Supporting colors | Pale blue panels, dark body text, white backgrounds |
+| Margins | Left/right 0.25 inch, shared by body/header/footer; body top 0.90 inch, bottom 0.70 inch |
 | Font | Space Grotesk, regular and bold |
 | Type sizes | Title 28 pt; section 16 pt; subheading 12 pt; body 11 pt; captions, identification, and footer 10 pt |
-| Identification | The PUNISHERS / 30579 together at upper left, a separate blue page-number badge at upper right, and season in the footer |
-| Navigation | Subject badge separate from an explicitly labeled award connection; story themes appear in titles, not mixed keyword badges |
+| Identification | Rounded orange banner at upper right: `PUNISHERS #30579 \| 4`, with the actual page number and black text; season in footer |
+| Navigation | Title top-aligned with the banner in a shared two-column header, with no extra heading space. Banner-to-award gap 7 pt; visible header-to-body clearance at least 12 pt. No Subject badge |
+| Subtopics and supporting points | Descriptive, unnumbered headings/points; retain page/team numbers and factual numbers |
 | Components | Blue table headers, alternating row fills, rounded callouts, three-step flow diagrams, comparison columns, and captioned image panels |
+
+The logo-bullet treatment is a separate experiment, not a shared-template
+default or an approved rule. The current comparison uses
+`build\portfolio.pdf` for plain, unnumbered headings and
+`build\portfolio-logo-bullets-preview.pdf` for a gloves-only marker beside topic
+headings. The reusable transparent PNG,
+`assets\punishers-boxing-gloves.png`, is extracted from the original embedded
+artwork in the supplied `punishers-final.svg`: the gloves and laces retain their
+original shape and colors, without the lettering, team number, or circular rings.
+The experimental wrapper uses the same marker size for every topic: the larger
+Community/Fundraising example selected by the team. The **glove bodies**, rather
+than the whole image, match the measured height of `Community` at the shared
+16-point heading size. Top-align the glove bodies with the subtitle letters;
+the strings extend above the text. Do not resize markers based on whether a
+particular subtitle contains descenders. The image retains its aspect ratio.
+The original supplied logo is unchanged. The reusable PNG and opt-in
+[`experiments\glove-markers.typ`](experiments/glove-markers.typ) entry point are
+saved in Git so the team can resume the experiment later. It is not imported by
+`main.typ` and is not an adopted formatting rule. Original-logo working copies,
+PDFs, and rendered previews remain under ignored `build`.
+
+To rebuild the saved experiment, use the same pinned compiler and fonts as the
+normal build, substituting the compiler's full path if it is not on PATH:
+
+```powershell
+typst compile --root doc\team\portfolio --ignore-system-fonts --font-path doc\team\portfolio\fonts doc\team\portfolio\experiments\glove-markers.typ doc\team\portfolio\build\portfolio-logo-bullets-preview.pdf
+```
+
+Create `build` first on a fresh checkout, as shown in the normal build instructions.
+
+The outreach draft also uses shared `photo-story` rows: a visual on the left
+with a top-aligned, left-aligned narrative on the right and a 16-point gutter. Shared
+`photo-reserve` blocks show pale-blue bordered boxes labeled only `PHOTO`,
+without visible asset requests or missing-item notes;
+the intended image and permissions stay in the page plan or source comments.
+Two parallel teaching examples use matching panels on the STEM-awareness page.
+Reserved space is not event evidence.
+Selected photos supplied December 12 now replace the FLL, Localization 101,
+3D-printing, and Sanford placeholders. The funding image is explicitly captioned as separate
+American Crystal Sugar support, not a Kiwanis event photo. The
+[record asset register](../records/assets/README.md)
+links all sixteen supplied photos and their provenance; five selected copies are
+used here. The undated strategy-discussion photo remains linked from strategy
+records, not attributed to the MVP matrix or added as a new portfolio story.
+Only Kidfest retains a neutral photo placeholder. Shared `photo-panel` blocks
+preserve image aspect ratio within the available width and maximum height,
+without cropping or invisible letterbox padding. Images align to the column's
+leading edge, and 10-point captions center within the actual image width,
+6 points beneath it. Above/below prose shares the image's leading edge;
+parallel panels and adjacent narratives align at the top.
+When approved pictures arrive, replace the reservations with contained photos
+and short captions centered beneath them; confirm crop, permissions, and fit
+in the rendered PDF. Keep consequential evidence limits close to the claim,
+while internal provenance stays in records and source comments.
+See the [outreach allocation](page-plan.md#outreach-draft-allocation-december-12-2026)
+for the page-by-page visual plan and award-evidence boundaries.
+Fundraising uses side-by-side tables for the dated accounting snapshot's income
+categories and the organization donations included in that income. Additional
+American Crystal Sugar support is identified in its photo caption, not added
+to the snapshot total. Posting/reconciliation status and incomplete honey
+accounting stay in records and the page plan, not PDF disclaimer blocks.
+Do not add a breakdown to its parent total.
 
 Sponsor-example colors are not used. The pale panel tint is a layout choice,
 not an additional supplied brand color. This is a styling draft for human
@@ -143,7 +226,7 @@ and approved photos of four hood iterations and the final counter-roller design
 on the same second page, with left-to-right explanations of the alternatives.
 The print-discovery account stays in captions centered beneath each relevant
 hood or pair. A decision bridge leads to the final photo, with its mechanism
-explanation vertically centered alongside it in a shared panel.
+explanation top-aligned alongside it in a shared panel with a 16-point gutter.
 It retains all five reported component examples and all eight decision weights.
 The chart and goal/choice flow are native Typst vectors, not drawings of
 unrecorded mechanism geometry. The hood photo and print-direction/thickness
@@ -159,12 +242,15 @@ layers, slightly less backspin, but not elimination).
 The four other component summaries now have a separate third page rather than
 being compressed beneath the photos.
 Intake photos are still needed; no images are invented or
-pulled from the example portfolio. Text sizes and margins are unchanged; heading spacing
-is more compact. This draft has not received a new formal review or human approval.
+pulled from the example portfolio. Text sizes are unchanged; heading spacing
+is more compact. The latest December 12 generation rules set shared side margins
+to 0.25 inch, with a 0.90-inch body top margin for header clearance,
+a 0.70-inch bottom margin, and consistent 16-point photo/text gutters.
+This draft has not received a new formal review or human approval.
 Team narratives use a consistent first-person voice, including evidence
 limitations. Changing voice does not change the reported status of source claims.
-The subject badge says `Subject: Mechanical` on all three pages; the separate
-`Award connection: Think` label identifies the supported narrative connection,
+The mechanical pages have no Subject badge; the separate
+`Award connection: Think` beneath the team/page banner identifies the supported narrative connection,
 not an award assessment. See the [editorial guidance](editorial-guide.md#keep-the-teams-voice-consistent).
 No automatic detail-level selector or Markdown-to-PDF conversion is added.
 Do not delete content or shrink text to hold the earlier one-page trial layout.

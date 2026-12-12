@@ -84,11 +84,13 @@ receiving both at the same event.
 
 ## Current prototype status
 
-The three-page mechanical draft is not an event-ready portfolio. It has no
-dedicated cover; the shared page header identifies team 30579. Its matrix and component story
-are based on supplied records; performance claims remain reported. The page has
-an AI-assistance credit, but still needs human review. Two unused sample content
-files remain outside the assembled PDF.
+The six-page outreach/mechanical draft is not an event-ready portfolio. It has
+no dedicated cover; the shared page header identifies team 30579.
+Three outreach pages reserve space for missing approved images; three mechanical
+pages retain the matrix and component story. Claims remain based on supplied
+records, not independently verified outcomes. The assembled document has an
+AI-assistance credit but still needs human review. The unused programming sample
+remains outside the assembled PDF.
 Compilation alone does not prove compliance, page fit, readability, eligibility,
 or factual accuracy. Use this reference before approving a final page plan and
 event edition; do not mistake the current preview build for a publishing gate.

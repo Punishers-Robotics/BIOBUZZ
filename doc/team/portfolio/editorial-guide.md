@@ -45,6 +45,86 @@ portfolios before an event. A good story, clear flow, and explanatory pictures
 and diagrams matter more than packing every available fact onto a page.
 This is team guidance, not an additional FTC rule or a verified reading-time claim.
 
+### Apply these rules on every generation
+
+- **Publish the story, not the work queue.** Do not show follow-up items,
+  incomplete-item lists, documentation priorities, missing-photo requests, or
+  prompts for students as portfolio points, callouts, captions, or placeholders.
+  Keep those in the story register, source comments, or a separate chat prompt
+  for human consideration. Show reserved photo space as a pale-blue bordered box
+  labeled only `PHOTO`, without visible asset requests or missing-item notes.
+  These layout placeholders are not evidence. Never invent completion,
+  evidence, or an image to fill that space.
+- **Keep internal status notes out, not just literal TODOs.** Bookkeeping,
+  posting/reconciliation status, partial-report warnings, and explanations of
+  information to add later belong in records and internal planning. Do not put
+  "Received, not yet posted" or "Report scope" blocks in the portfolio, or
+  paraphrase the same work queue as a disclaimer. Use a dated, accurately labeled
+  snapshot and a concise factual caption instead. Omit a claim if it cannot be
+  presented honestly without an unresolved explanation; do not silently combine
+  unreconciled amounts, imply completeness, or invent an updated total.
+- **Keep claims honest without presenting TODOs.** Omit unsupported claims or
+  narrow them to what the records establish. Retain concise qualifications needed
+  to interpret a result, such as "reported observation" or "recorded income,
+  not profit"; do not add "we still need to..." tasks. A human-selected,
+  documented team plan may be explained as a plan, never as completed work.
+- **Use balanced margins.** The shared Letter layout uses **0.25-inch left/right**
+  margins for content, header, and footer, giving them common horizontal edges.
+  Use a **0.90-inch top** body margin for header clearance and a **0.70-inch bottom**
+  margin for the footer. The raised title stays in the header, not below a blank band.
+  Keep the agreed type sizes, internal padding, and column gutters so the wider
+  layout does not feel cramped. Check the rendered frame, visuals, and page fit;
+  do not shrink margins further to fit copy.
+- **Do not number subtopics or supporting points.** Use descriptive headings
+  such as `Recruitment` and `Mentoring`, without number prefixes or a sequence
+  continuing across pages. Keep page/team numbers, dates, measurements,
+  factual revision names, and internal criterion IDs. This replaces the earlier
+  space-separated numbering rule.
+- **Keep orange opt-in.** Text orange is `#ff9900`; highlight orange is `#ffbd59`.
+  These supplement, not replace, the blue palette. The approved use is the
+  highlight-orange team/page banner at upper right, with black text.
+  Other placements still require human direction; do not automatically recolor
+  headings, tables, or callouts. Check readability and contrast at each placement.
+- **Use the shared page hierarchy.** At upper right, show
+  `PUNISHERS #30579 | 4` (using the actual page number) inside a rounded
+  `#ffbd59` banner with black lettering. Keep the team name, number, pipe, and
+  page number together.
+  Place the right-aligned award connection immediately underneath it.
+  Put the story title and main thought at upper left; do not render a Subject
+  badge or a separate page-number badge. Apply this across portfolio content pages.
+- **Raise titles into the header row.** Top-align each 28-point story title with
+  the orange team/page banner, using separate left/right columns and the existing
+  gutter. Do not leave a separate blank title band above the body or add heading
+  space above the title. Leave **7 points** between the orange banner and award
+  line, then **at least 12 visible points** between the header and first body content, including a
+  main-thought callout. Do not pack the award line against either neighbor.
+  Preserve the 0.25-inch side margins, agreed type sizes, and footer.
+  Check every title for wrapping, clipping, and collisions
+  with the banner, award connection, or body.
+- **Align photos and text consistently.** Top-align adjacent photo and narrative
+  blocks, whether the photo is on the left or right; do not vertically center
+  one narrative while top-aligning another. Left-align prose and use a consistent
+  **16-point gutter** between photo/text columns. Above/below prose should share
+  the photo's leading edge. Center a caption within the actual image or depicted
+  part/group width, not an oversized invisible fitting box, and use **6 points**
+  between a standard photo and its caption. Preserve aspect ratio; cap dimensions
+  without adding letterbox space that shifts the visible image away from its
+  text. Keep parallel panels on shared top edges and consistent caption gaps.
+  Preserve the hood comparison's part-specific labels and leader lines, aligning
+  those caption rows rather than forcing them into a generic single-photo caption.
+
+Before sharing each generated PDF, check all rendered pages for visible work
+items, internal status/disclaimer blocks, asset requests, compact title placement,
+header clearance, actual image edges, adjacent text alignment, caption gaps,
+unnumbered subtopics, balanced margins, and unrequested orange use.
+Report evidence gaps separately; do not hide material
+uncertainty by turning incomplete work into an accomplishment.
+
+The supplied team logo is being tried as a topic marker in a separate preview.
+It is **not an approved formatting rule** and must not appear automatically in
+the default portfolio. Keep experiments isolated until the team explicitly
+adopts a treatment; do not treat a request to preview one as approval.
+
 Start each story with its main takeaway, not a list of activities. Give the
 reader a connected explanation: **challenge or goal -> choices and reasons ->
 evidence or reported observations -> learning and the next decision**. Adapt this
@@ -78,8 +158,8 @@ For iteration photos, center each caption beneath the part or group it explains,
 using the actual image positions rather than equal-width page columns by default.
 Tell each change/reason/observation together; do not make readers reconstruct
 the discovery from fragments above and below an image. Pair a tall mechanism
-photo with a vertically centered, left-aligned explanation when that gives a
-clear reading order. Keep internal provenance cautions in records; express
+photo with a top-aligned, left-aligned explanation, using the same photo/text
+gutter as other pages. Keep internal provenance cautions in records; express
 consequential evidence limits briefly beside the relevant claim. Keep the
 AI-assistance credit separate from technical captions.
 
@@ -101,20 +181,21 @@ problems within the agreed layout; do not shrink text or force one story per pag
 Write published team narratives in first-person plural: **we**, **our**, and
 **us**, including captions and callouts. Use "we chose" for decisions and
 "we observed" for qualitative observations. Preserve uncertainty in the same
-voice: "we have not measured reliability" or "we still need to document the
-test conditions," not a switch to an outside reviewer saying "the team reportedly."
+voice: "our observed result was qualitative," not a switch to an outside reviewer
+saying "the team reportedly" or a documentation task such as "we still need to
+document the test conditions."
 Do not turn a reported observation into a verified or measured result when
 changing voice. Source status and provenance remain in records and internal
 traceability; keep consequential limitations visible in the PDF.
 Attributed quotations and external-source descriptions may use their own voice.
 Review reports and factual records retain their separate reporting conventions.
 
-### Separate navigation from award connections
+### Separate story titles from award connections
 
-Keep **Subject: Mechanical**, **Subject: Programming**, or **Subject: Outreach**
-in the shared subject badge. Use the same subject label across a multi-page
-story. Put supported award connections in a separate, explicitly labeled
-**Award connection: Think** line, not in the subject badge.
+Use the story's main thought and title at upper left, without a Subject badge.
+Keep supported award connections in a separate, explicitly labeled
+**Award connection: Think** line at upper right, beneath the orange team/page
+banner. Keep this structure consistent across multi-page stories.
 Award labels identify the narrative connection, not qualification or coverage.
 Keep criterion IDs in source comments and the story register.
 Use page titles and section headings for story themes such as choices or
