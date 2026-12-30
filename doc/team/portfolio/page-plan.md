@@ -104,6 +104,19 @@ The base allocation is 13 content pages plus up to two reserve pages.
 Reallocate deliberately; do not create filler, duplicate summaries, or shrink
 text to preserve an arbitrary slot.
 
+**Mechanical limit set by the user, December 29, 2026:** All mechanical content,
+including the engineering process, must fit on **five pages total**. Drafted order:
+
+1. Engineering process, first-MVP choice, and R2 master sketch
+2. Drivetrain V1-V3
+3. Intake
+4. Transfer V1-V2 and the four-ball stop
+5. Shooter V1-V3 and flower intake
+
+This is one page more than page 7 plus pages 8-10 above. Taking it from the reserve
+is a proposal; the table is unchanged until a human confirms. The five pages are a
+preview, not yet in `main.typ`, which still renders the earlier three-page MECH-01.
+
 These connections are candidates, not a claim of criterion coverage. Not every
 outreach category or award needs a dedicated page. Fundraising, mentoring,
 recruitment, awareness, and service earn space through relevant supported evidence.

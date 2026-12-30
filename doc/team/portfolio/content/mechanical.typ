@@ -85,8 +85,6 @@
   ]
 
   #v(6pt)
-  #text(weight: "bold", fill: brand.accent)[From scope to component iterations]
-  #linebreak()
   #text(size: 10pt)[
     Prepared with GitHub Copilot assistance.
   ]
