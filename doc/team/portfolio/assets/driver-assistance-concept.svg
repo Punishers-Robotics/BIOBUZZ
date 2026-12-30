@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180">
+  <title>Conceptual turret aiming, flywheel adjustment, and readiness light</title>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L6 3L0 6Z" fill="#0075C0"/>
+    </marker>
+  </defs>
+  <g stroke="#003683" stroke-width="3" stroke-linejoin="round">
+    <rect x="30" y="72" width="115" height="76" rx="9" fill="#EDF5FC"/>
+    <g fill="#003683">
+      <rect x="22" y="83" width="13" height="23" rx="3"/>
+      <rect x="22" y="116" width="13" height="23" rx="3"/>
+      <rect x="140" y="83" width="13" height="23" rx="3"/>
+      <rect x="140" y="116" width="13" height="23" rx="3"/>
+    </g>
+    <circle cx="87" cy="109" r="23" fill="white"/>
+    <path d="M87 109L140 57" fill="none" stroke-width="12"/>
+    <path d="M147 50L189 16" fill="none" stroke="#0075C0" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+    <path d="M180 38H211V9H180" fill="none"/>
+    <path d="M46 57H105" fill="none" stroke="#0075C0" marker-end="url(#arrow)"/>
+    <circle cx="355" cy="91" r="47" fill="#EDF5FC"/>
+    <circle cx="355" cy="91" r="14" fill="white"/>
+    <path d="M355 45V62M401 91H384M355 137V120M309 91H326" fill="none"/>
+    <path d="M305 59A62 62 0 0 1 415 99" fill="none" stroke="#0075C0" marker-end="url(#arrow)"/>
+    <path d="M394 124L425 155" fill="none" stroke="#0075C0" marker-end="url(#arrow)"/>
+    <circle cx="592" cy="77" r="33" fill="#EDF5FC"/>
+    <path d="M572 104V127H612V104M574 137H610M581 147H603" fill="none"/>
+    <path d="M592 17V5M548 34L538 24M636 34L646 24M540 77H526M644 77H658" fill="none" stroke="#0075C0" stroke-linecap="round"/>
+  </g>
+</svg>

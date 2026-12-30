@@ -41,6 +41,35 @@ Not yet recorded. Explain whom we want to reach, their needs, and our objectives
 
 ## Current activities and partnerships
 
+Eight additional 2026 events were supplied December 18, with the year explicitly
+confirmed by the user. Draft records are indexed in
+[STEM awareness](stem-awareness/README.md#results-feedback-and-supporting-records)
+(Nativity, ND Homeschool conference, Senator Hoeven's staff),
+[fundraising](fundraising/README.md#results-and-supporting-records)
+(Bobcat, Fargo Kiwanis, Fargo Jet Center, FM Engineering), and
+[recruitment](recruitment/README.md#mentor-recruitment)
+(the [Capstone discussion](recruitment/README.md#ftc-community-growth)).
+Secondary objectives are cross-linked without duplicating events. Bobcat funding
+is a reported outcome with unspecified amount/receipt status; other requests
+do not establish new funding, mentors, or teams. These records do not alter the
+financial snapshot or establish unique-reach totals.
+
+The user later added a separate
+[June 3 Capstone Academy presentation](recruitment/2026-06-03-capstone-academy-presentation.md)
+to the headmaster, interested students, and parents (about 15 people total).
+This is distinct from the April 28 discussion and does not establish a team
+launch. The Jet Center event's primary fundraising purpose was also explicitly
+confirmed; mentorship remains secondary.
+
+The user also clarified fundraising as the primary purpose of the February
+Kiwanis and March FM Engineering presentations. Their records were moved to
+fundraising, preserving awareness/mentoring objectives as secondary and
+without adding financial receipts or duplicating activities.
+
+The user directed that the June 29 Washington, DC meeting with Hoeven's office
+be placed in STEM awareness. Its single record was moved there; the funding
+request and staff-only meeting boundary remain unchanged.
+
 The draft [June 5, 2026 Midwest Kidfest record](stem-awareness/2026-06-05-midwest-kidfest.md)
 describes a shared booth with Central Cass FTC teams for robot demonstrations,
 questions, awareness, and youth recruitment into FTC. The event's estimated
@@ -62,9 +91,17 @@ net proceeds.
 
 ## Results, feedback, and evidence
 
-Not yet recorded. Link dated events, verified counts, collection methods,
-feedback, and follow-up. Distinguish attendance from demonstrated impact and
-avoid double-counting repeat participants.
+Seven user-approved photos were added to the existing Nativity, Bobcat,
+April/June Capstone, Fargo Jet Center, February Kiwanis, and Midwest Kidfest
+records on December 18, 2026. The
+[photo register](../assets/README.md#outreach-photos-supplied-december-18-2026)
+preserves supplied filenames, event associations, and permission limits.
+Photos support visible scenes, not independent attendance, funding, or recruitment
+results; records remain drafts. This intake did not change portfolio content.
+
+Link verified counts, collection methods, feedback, and follow-up when supplied.
+Distinguish attendance from demonstrated impact and avoid double-counting
+repeat participants.
 
 ## Next work and open questions
 

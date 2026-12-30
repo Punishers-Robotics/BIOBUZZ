@@ -5,6 +5,8 @@ records under `records` for your review.** You can also edit Markdown directly.
 The separate `portfolio` folder is a curated presentation of selected evidence,
 not the place to keep all your notes. The separate `requirements` folder defines
 the official award criteria and the team's targets, not team accomplishments.
+The separate `presentations` folder holds editable speech and slide sources;
+it is publishing content, not a replacement for factual records.
 Files elsewhere under `doc` are inherited
 SDK documentation; leave those separate from team material.
 
@@ -39,6 +41,14 @@ doc\team\
     review-guide.md             Consistent review and human action/stop conditions
     review-report-template.md   Reusable report with coverage and closure tracking
     content\                    Shortened portfolio narratives
+  presentations\                Editable speeches and slide sources
+    ftc-judging\
+      speech.md                 Slide titles, speakers, spoken text, and sources
+      README.md                 Editing and local PowerPoint build instructions
+      build.ps1                 Generates PowerPoint and previews from speech.md
+    night-at-the-movies\
+      README.md                 Fundraiser flyer editing and local PDF build
+      flyer.typ                 Movie-theatre layout reading the fundraiser record
 ```
 
 ## Where does my documentation go?
@@ -142,3 +152,9 @@ reviewers use stable closure conditions instead of starting endless rewrite loop
 There is **no automatic Markdown-to-Typst conversion or rubric evaluation yet**.
 Editing records alone does not rebuild or change the portfolio PDF. Follow the
 [portfolio instructions](portfolio/README.md) when updating publishing content.
+
+For the team's judging speech, edit
+[the presentation Markdown](presentations/ftc-judging/speech.md) and follow
+[its local build instructions](presentations/ftc-judging/README.md).
+The presentation builder reads that Markdown directly; it does not depend on
+chat history or change the portfolio PDF.

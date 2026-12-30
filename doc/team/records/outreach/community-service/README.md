@@ -31,7 +31,9 @@ individual students' responsibilities have not yet been recorded.
 
 The record is draft and reported, not independently verified. Craft participants
 are not additional attendees; supplies left are not confirmed future recipients.
-Individual student contributions and feedback remain open. No identifying patient
+The linked record includes December 23 reported feedback that patients and
+staff appreciated the visit; original feedback evidence and individual
+student contributions remain open. No identifying patient
 information or medical details are retained.
 
 ## Next steps and open questions

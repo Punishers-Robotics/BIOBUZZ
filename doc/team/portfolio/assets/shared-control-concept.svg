@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="120" viewBox="0 0 720 120">
+  <title>Driver Hub wireless link to a robot with onboard shared control</title>
+  <g stroke="#003683" stroke-width="3" stroke-linejoin="round">
+    <rect x="5" y="12" width="237" height="100" rx="12" fill="#EDF5FC"/>
+    <rect x="25" y="24" width="197" height="76" rx="4" fill="white"/>
+    <circle cx="232" cy="62" r="3" fill="#003683" stroke="none"/>
+    <path d="M13 54V70M9 62H17" fill="none" stroke-width="2"/>
+    <g fill="none" stroke="#0075C0" stroke-width="4" stroke-linecap="round">
+      <path d="M284 44Q329 6 374 44"/>
+      <path d="M297 58Q329 30 361 58"/>
+      <path d="M311 72Q329 56 347 72"/>
+    </g>
+    <circle cx="329" cy="86" r="5" fill="#0075C0" stroke="none"/>
+    <rect x="421" y="15" width="287" height="96" rx="9" fill="#EDF5FC"/>
+    <g fill="#003683">
+      <rect x="409" y="22" width="16" height="27" rx="4"/>
+      <rect x="409" y="78" width="16" height="27" rx="4"/>
+      <rect x="704" y="22" width="12" height="27" rx="4"/>
+      <rect x="704" y="78" width="12" height="27" rx="4"/>
+    </g>
+    <path d="M445 15V5H477V15" fill="none"/>
+    <rect x="438" y="27" width="252" height="72" rx="5" fill="white"/>
+    <path d="M674 84V60M668 66L674 60L680 66" fill="none" stroke="#0075C0" stroke-width="2"/>
+  </g>
+</svg>

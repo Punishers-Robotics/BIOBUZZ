@@ -25,6 +25,17 @@ The user supplied a clearer copy of the shift list:
 `dbe127d4-fa56-43b5-b29c-dab34948a56e-clipboard.png`.
 The role totals below use that clarification and the hours shown in the image.
 
+In the speech-planning chat December 22, 2026, the user additionally reported
+that thousands went by the team's booth. No durable source link, exact number,
+or counting method was supplied. This is a reported pass-by estimate, not an
+independently checked count of visitors who interacted with the team.
+
+**Speech reaffirmation, December 23, 2026:** The user again reported that
+thousands came by the team's booth. This preserves the booth pass-by estimate,
+not the separate event-wide attendance figure or a count of direct
+interactions. No exact count, counting method, or durable chat link was supplied.
+The description remains draft/reported, pending human review.
+
 ## Purpose and context
 
 Midwest Kidfest is described as a community event. The team participated to
@@ -45,6 +56,11 @@ The source estimates **about 10,000 total event attendees**. This is the
 event-wide audience, not a count of booth visitors, direct interactions, unique
 people reached by the team, or recruits. The estimate's source and counting
 method were not supplied.
+
+The December 22 account separately describes **thousands passing the booth**.
+Keep this pass-by description distinct from the approximately 10,000 event
+attendees and from direct booth interactions. It does not establish how many
+people stopped, learned about STEM, or subsequently joined FTC.
 
 Twelve team members volunteered for different lengths of time. Adding each
 person's hours from the screenshot gives **61.25 total volunteer hours**:
@@ -70,7 +86,16 @@ The same activity is linked across categories rather than counted twice.
 
 ## Supporting evidence and next steps
 
-No booth photos, organizer attendance report, demonstration materials, or
+[Midwest Kidfest booth photo](../../assets/outreach/stem-awareness/2026-06-05-midwest-kidfest-booth.jpg)
+shows a group at a shared outdoor robotics booth beneath a canopy, with robot
+and team displays. The user confirmed its association with June 5, 2026 and
+approved repository storage on December 18, 2026.
+It supports the visible booth scene, not event attendance, direct booth reach,
+volunteer hours, participant identities, or recruitment outcomes.
+Source filename, processing, and permission limits are in the
+[photo register](../../assets/README.md#outreach-photos-supplied-december-18-2026).
+
+No organizer attendance report, demonstration materials, or
 aggregate follow-up records were supplied. Useful follow-up includes the
 partner-team identities,
 specific student contributions, direct booth engagement, and any subsequent

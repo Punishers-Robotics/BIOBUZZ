@@ -1,8 +1,20 @@
 #import "template.typ": portfolio, topic-page
-#import "content/mechanical.typ": choices, iterations, system-iterations
-#import "content/outreach.typ": recruitment-mentoring, stem-awareness, community-fundraising
+#import "content/team.typ": introduction
+#import "content/mechanical.typ": iterations, system-iterations
+#import "content/outreach.typ": recruitment-mentoring, stem-awareness, community-awareness, fundraising
+#import "content/programming.typ": driver-assistance, stationary-shooting, autonomous-recipes
+#import "content/strategy.typ": game-strategy
+#import "content/engineering.typ": engineering-process
+#import "content/ai-workflow.typ": ai-workflow
 
 #show: portfolio
+
+#topic-page(
+  "Meet the PUNISHERS",
+  awards: "Inspire",
+)[
+  #introduction
+]
 
 #topic-page(
   "Invite. Teach. Support.",
@@ -28,25 +40,47 @@
 ]
 
 #topic-page(
-  "Serve and support",
-  awards: "Inspire / Sustain (funding)",
+  "Bring robotics to others",
+  awards: "Reach / Inspire",
   notice: [
-    *Our contribution:* bring robotics activities to our community and
-    involve students in raising funds for our season.
+    *Our contribution:* introduce FIRST beyond competition and bring
+    robotics activities to children and families.
   ],
 )[
-  #community-fundraising
+  #community-awareness
 ]
 
 #topic-page(
-  "Focus the first MVP",
-  awards: "Think",
+  "Fund our season",
+  awards: "Sustain (funding)",
   notice: [
-    *Our choice:* pollen-only intake and shooting for the first minimum viable
-    product (MVP), favoring simplicity and readiness over the highest performance rating.
+    *Our contribution:* students present our robot and vision, seek community
+    support, and help raise funds for our season.
   ],
 )[
-  #choices
+  #fundraising
+]
+
+#topic-page(
+  "Finding our MVP (pollen)",
+  awards: "Design / Think",
+  notice: [
+    *Our strategy:* V2 focuses 100% on pollen and maximizing hive tips in
+    autonomous and TeleOp, with the whole alliance in mind.
+  ],
+)[
+  #game-strategy
+]
+
+#topic-page(
+  "Our Engineering Process",
+  awards: "Think / Design",
+  notice: [
+    *Our process:* design the whole system, prove a complete scoring cycle,
+    then improve the robot through strategy-led iterations.
+  ],
+)[
+  #engineering-process
 ]
 
 #topic-page(
@@ -69,4 +103,40 @@
   ],
 )[
   #system-iterations
+]
+
+#topic-page(
+  "Aim. Adjust. Signal.",
+  awards: "Control / Think",
+)[
+  #driver-assistance
+]
+
+#topic-page(
+  "Turn shots into targets",
+  awards: "Think / Control",
+)[
+  #stationary-shooting
+]
+
+#topic-page(
+  "Autonomous as a recipe",
+  awards: "Think / Control",
+  notice: [
+    *Our goal:* select the routine, alliance color, start, and final park
+    before running, without changing code.
+  ],
+)[
+  #autonomous-recipes
+]
+
+#topic-page(
+  "Our ideas. AI support.",
+  awards: "Connect / Inspire",
+  notice: [
+    *Our approach:* we supply the facts and decisions. AI helps us adapt
+    code and organize our story.
+  ],
+)[
+  #ai-workflow
 ]

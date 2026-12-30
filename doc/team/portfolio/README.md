@@ -60,31 +60,167 @@ orange team/page banner. Further orange placements need human direction.
 
 ## What is ready
 
-`main.typ` currently assembles a **six-page working preview**, without a cover:
+`main.typ` currently assembles a **thirteen-page working preview**, without a cover:
 
 | Preview physical page | Content |
 |---|---|
-| 1 | Recruitment, then Mentoring (OUT-01 and OUT-02) |
-| 2 | STEM awareness (OUT-03) |
-| 3 | Community, then Fundraising (OUT-04 and OUT-05) |
-| 4-6 | MECH-01: MVP choice, hood/counter-roller discovery, then other component iterations |
+| 1 | TEAM-01: Meet the PUNISHERS—mission, GEAR principles, coach/mentor-led ESP, and defined responsibilities |
+| 2 | Recruitment and mentoring; April/June Capstone visits |
+| 3 | STEM knowledge sharing: Learning Days presentations and the media note |
+| 4 | Nativity, ND Homeschool conference, Washington, DC/Hoeven's staff with the supplied visit photo, Sanford community service, and WDAY at BIOBUZZ recruiting night |
+| 5 | Honey fundraising and funding snapshot; one fundraising-outreach table for Bobcat, Kiwanis, Jet Center, and FM Engineering, with event photos |
+| 6 | STRAT-01: Finding our MVP (pollen)—weighted decision matrix, reveal-day question, V1/V2 progression, adaptable autonomous, and match priorities |
+| 7 | ENG-01: Our Engineering Process—system design and the supplied V-model, Steel Thread/MVP/incremental value, and the strategy-led Ri3D/V1/V2 iteration plan |
+| 8-9 | MECH-01: hood/counter-roller discovery, then other component iterations |
+| 10 | PROG-01: turret aiming, distance-based flywheel speed, readiness indication, and shared code across match configurations |
+| 11 | PROG-02: Pinpoint/Pedro Pathing aiming inputs and last season's shooting-to-Desmos calibration process, reused as an approach this season |
+| 12 | PROG-03: Flexible autonomous recipes, planned no-code setup selections, pickup adjustments, and named field positions |
+| 13 | TEAM-02: AI-assisted code reuse, student-provided factual records, reusable communications, and professional technical skills |
 
-The new outreach draft uses the existing three-page allocation for eventual
-content pages 2-4; it does not add five separate pages or consume the separate
-sustainability allocation. The latest formatting pass also removes reader-facing
+The third software page, **Autonomous as a recipe**, follows page 11 and keeps
+the AI workflow as the closing page. Solo, alliance, and leave & park only
+are the proposed routine choices. Color, start, and final park are intended
+pre-run selections without code edits; easy pickup-location adjustment is
+a separate requirement. The named-position approach is user-reported, and
+the workflow graphic is conceptual rather than a verified setup interface.
+See the [programming source account](../records/programming/README.md#flexible-autonomous-recipes).
+
+The December 24 closing page, **Our ideas. AI support.**, explains the team's
+reported use of GitHub Copilot and VS Code with GPT-based models. A conceptual
+workflow diagram connects student content, repository records, AI-assisted
+drafts, and possible communication formats. Portfolio, speech, and Q&A are
+existing source examples; grant writing and engagement write-ups are
+possibilities, not claimed completed submissions. Modular code, centralized
+sources, and Git version control are concrete professional-practice examples,
+not a certification or measured skill/time-saving result.
+See the [team workflow record](../records/team/ai-assisted-workflow.md).
+
+The December 21 engineering-process page, **Our Engineering Process**, sits directly
+after the MVP strategy page. The user-selected V-model picture pairs requirements,
+system, subsystem, and module design with acceptance, system, integration, and
+unit testing around the build phase. Three capability stages explain Steel
+Thread, MVP, and incremental value; a team-specific table connects Ri3D, V1,
+and V2 scope to the game strategy. The diagram and test prompts explain the
+intended process, not proof of completed validation. Generic lift, house, and
+Version 1-5 examples are not adopted as team history, and V2 completion is not
+claimed. The supplied picture replaces the initial recreated diagram; only
+the white diagram panel is cropped into record and publishing assets, preserving
+its labels and colors without the surrounding notes. The original source and
+creator remain unrecorded.
+See the [draft process record](../records/strategy/engineering-process.md) and
+[ENG-01 planning entry](page-plan.md#engineering-process-story-december-21-2026).
+
+The December 20 consolidation, **Finding our MVP (pollen)**, combines the
+former game-strategy and first-MVP design pages into one page. The full eight-row
+decision matrix shows criterion weights, all three options' ratings, and weighted
+totals of 907, 842, and 794. Its tradeoff favors simplicity and MVP readiness over
+the highest performance rating. The September MVP choice remains distinct from
+the later season strategy decision. The page also preserves the reported progression:
+questioning nectar/flower scoring at the first meeting on reveal day, building
+V1 with options open, then committing V2 to pollen and hive tips in both
+autonomous and TeleOp. V2 completion or performance is not claimed.
+The closing section connects modular autonomous adjustments to learning from
+Exodus at MTI, where the team reports partnering with and watching them.
+It identifies Exodus as last season's FIRST Championships world champion and
+MTI winner per the user's clarification, not independently checked results.
+This remains brief prior-season context, not a detailed DECODE case study.
+The decision is informed by the user-supplied RoboCodex video.
+Collecting pollen from flowers remains allowed;
+nectar and flower scoring are not objectives. Qualification ranking points
+and finals scoring are distinct priorities. The detailed Auto Excellence
+routine, unverified numerical ranking rules, and invented research charts are
+excluded. The matrix replaces the discussion photo and separate totals chart
+to prioritize visible decision evidence on the single page; the approved photo
+remains available in assets without an assigned decision date.
+The video title/channel and public description
+were checked, not the full video/transcript or underlying dataset. See the
+[strategy record](../records/strategy/game-strategy.md) and
+[STRAT-01 planning entry](page-plan.md#game-strategy-story-december-20-2026).
+
+The opening content page was selected December 17 and retitled **Meet the
+PUNISHERS** December 18, 2026. A transition after the mission introduces GEAR
+as the principles defining how we work toward that mission together. Its photo
+reservation is a neutral `PHOTO` box; individual assignments are omitted.
+The mission uses the corrected "We strive" wording and remains aspirational.
+A centered blue SVG gear sits closely below the mission/photo row between
+unboxed principles: G = Growth Mindset and
+E = Excellence on the left, A = Accountability and R = Reach out on the right. The learning
+narrative introduces the reported many-new-members season, followed by
+blue Explain/Show/Practice chevrons, each with a centered title and explanation,
+for building confidence before handing over
+responsibilities. Working together uses a short captain introduction above two
+side-by-side tables for crew responsibilities and competition roles, with shared
+blue headers and alternating row fills rather than repeated cards.
+The captain introduction reflects the December 18 clarification: technical lead
+across mechanical and programming, future competition spokesperson, and
+collaboration with coaches and mentors toward shared team goals.
+GEAR and crew summaries
+describe team expectations and defined duties, not independently verified
+outcomes. The gear illustration is locally authored explanatory artwork,
+not a new team logo. The page uses the shared header and plain, unnumbered
+headings, without adopting the experimental glove markers.
+
+The outreach draft now uses four pages (physical pages 2-5), following the user's
+December 18 request for more pictures and permission to use a fourth page when
+useful. This takes one provisional reserve page, not the separate sustainability
+allocation. Seven new publishing photos match the approved record copies:
+Kidfest and both Capstone visits on page 2, Nativity on page 4, and Bobcat,
+February Kiwanis, and Jet Center on page 5. Existing photos remain, with larger
+Learning Days panels on page 3. The December 18 expansion retains nine additional
+2026 events. At the user's direction, Jet Center, February Kiwanis, and
+FM Engineering share Bobcat's fundraising-outreach table on page 5, not page 2.
+Capstone's April discussion and June 3 presentation
+are separate activities grouped under Recruitment before Mentoring.
+The user explicitly confirmed that no team was started; the page describes
+an effort to encourage formation, not successful recruitment.
+The June presentation's about-15-person audience is reported, not a new-team outcome.
+Washington, DC/Hoeven's staff is
+in STEM awareness, retaining its broader funding request without claiming an
+award or receipt. Bobcat funding is reported without assigning the snapshot's
+amount to that presentation. The latest formatting pass also removes reader-facing
 documentation tasks from the mechanical copy without changing its reported
 results. Planned final page
 numbers are not these preview page numbers.
 Source records are linked in the [story register](page-plan.md#turn-ideas-into-stories)
 and identified in Typst source comments. Outcomes are team-reported, not verified.
-`content/outreach.typ` now contains real-content drafts with visible photo
-reservations. `content/programming.typ` remains an unused sample prompt.
+`content/outreach.typ` now contains four real-content drafts with selected photos
+and no photo reservations. Source and permission details are in the
+[record photo register](../records/assets/README.md#outreach-photos-supplied-december-18-2026).
+`content/programming.typ` now contains the first PROG-01 draft:
+**Let the driver focus on the game**, under the page title **Aim. Adjust. Signal.**:
+auto-aiming turret, distance-based flywheel speed adjustment, and the function
+of a ready-to-shoot light. Prior-season use and current integration status
+remain in records, not rollout commentary on the page. A conceptual schematic
+and a converging software-flow diagram explain the reported common implementation across
+TeleOp/Auto, Red/Blue, starting positions, and autonomous routines.
+Controller and route icons represent driver and autonomous requests feeding one
+shared implementation that controls the robot. This replaces the hardware-link
+trial; the arrows represent software flow, not wireless communication. Both
+graphics are conceptual, not hardware-wiring diagrams. The separate closing
+paragraph explains the maintain-once benefit across all match combinations.
+The page explains the reported approach
+without inventing readiness conditions, current integration, or measured
+performance gains; see the [story direction](page-plan.md#programming-story-direction-december-18-2026).
+PROG-02, **Turn shots into targets**, connects Pinpoint odometry and Pedro
+Pathing's estimated position/heading with known goal coordinates and the team's
+stationary aiming calculations. The calibration narrative follows the user's
+reported process: hundreds of shots, repeatable distance/velocity pairs, then
+a curve fitted in Desmos to derive an equation for code. After an explicit
+clarification, the page labels that testing as last season's work and explains
+that this season reuses the approach, not established historical coefficients.
+Its geometry schematic uses illustrative positions, not an official BIOBUZZ
+field layout. No current-season shot-data graph, fitted coefficients, completed
+trial comparisons, or moving-shot compensation are presented. Moving-shot
+tuning remains reserved for the last software page, which is not yet generated.
 `template.typ` owns typography, colors, identification, captions, evidence cards,
 and comparison layouts. These are lightweight Typst files, **not Markdown**;
 Markdown conversion is not part of this prototype.
 
-The outreach and mechanical stories are drafts, not approved publishing copy.
-The remaining programming sample is a writing prompt, not team accomplishments.
+The team, outreach, mechanical, and programming stories are drafts, not approved
+publishing copy. The programming draft is an approach-level introduction, not
+a verified sensor/control implementation or reliability result. The second
+programming page explains localization inputs and the reported historical
+calibration process, not measured current-season calibration outcomes.
 The shared styling now uses the supplied team branding and portfolio example;
 see [Visual styling](#visual-styling). The layout and page plan remain drafts.
 US Letter is

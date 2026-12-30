@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="95" viewBox="0 0 720 95">
+  <title>Driver and autonomous requests converge on shared code that controls the robot</title>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L6 3L0 6Z" fill="#0075C0"/>
+    </marker>
+  </defs>
+  <g stroke="#003683" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M17 7H49Q57 7 59 16L64 32Q65 40 58 40L46 31H20L8 40Q1 40 2 32L7 16Q9 7 17 7Z" fill="#EDF5FC"/>
+    <path d="M16 15V27M10 21H22" fill="none"/>
+    <circle cx="45" cy="17" r="2" fill="#003683" stroke="none"/>
+    <circle cx="51" cy="23" r="2" fill="#003683" stroke="none"/>
+    <g fill="none" stroke="#0075C0">
+      <path d="M7 84V60H29V78H52V56"/>
+      <path d="M46 62L52 56L58 62"/>
+    </g>
+    <circle cx="7" cy="84" r="4" fill="white"/>
+    <g fill="none" stroke="#0075C0">
+      <path d="M232 24H250L278 47H298" marker-end="url(#arrow)"/>
+      <path d="M232 73H250L278 47"/>
+    </g>
+    <rect x="310" y="12" width="221" height="71" rx="8" fill="#EDF5FC"/>
+    <path d="M340 34L328 47L340 60M350 34L362 47L350 60" fill="none"/>
+    <path d="M544 47H588" fill="none" stroke="#0075C0" marker-end="url(#arrow)"/>
+    <rect x="607" y="25" width="93" height="44" rx="6" fill="white"/>
+    <rect x="621" y="33" width="65" height="27" rx="3" fill="#EDF5FC"/>
+    <g fill="#003683">
+      <rect x="600" y="29" width="10" height="15" rx="2"/>
+      <rect x="600" y="51" width="10" height="15" rx="2"/>
+      <rect x="697" y="29" width="10" height="15" rx="2"/>
+      <rect x="697" y="51" width="10" height="15" rx="2"/>
+    </g>
+    <circle cx="652" cy="45" r="9" fill="white"/>
+    <path d="M652 45L674 16" fill="none" stroke-width="6"/>
+  </g>
+</svg>

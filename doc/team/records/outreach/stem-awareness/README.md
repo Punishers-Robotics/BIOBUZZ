@@ -23,6 +23,33 @@ Broader outreach objectives and ongoing commitments are not yet recorded.
 
 ## Results, feedback, and supporting records
 
+[May 2, 2026: BIOBUZZ recruiting night and WDAY visit](../recruitment/2026-05-02-wday-recruiting-night.md)
+adds a reported opportunity to share the team's robotics vision for the
+FM area and raise awareness of STEM and FIRST. The primary record is in
+recruitment; do not treat the photograph as evidence of a published broadcast
+or add an unreported media audience.
+
+Additional 2026 activities supplied in chat December 18, with the year
+explicitly confirmed by the user; all are drafts pending human review:
+
+- [February 19: Nativity presentation and Q&A](2026-02-19-nativity-presentation.md):
+  reported audience of 100+ third- through fifth-grade students and teachers,
+  combined; no verified learning or recruitment outcome.
+- [February 24: Fargo Kiwanis presentation](../fundraising/2026-02-24-fargo-kiwanis-presentation.md):
+  students explained their robot, vision, FTC, and involvement opportunities
+  to 30+ members. The user later confirmed fundraising as primary, so its record
+  is in fundraising. This is separate from the November honey fundraiser.
+- [February 28: ND Homeschool conference](2026-02-28-nd-homeschool-conference.md):
+  reported robotics-program presentation; delivery details and audience size
+  are not yet recorded.
+
+The [June 29 meeting with Senator Hoeven's staff](2026-06-29-hoeven-staff-funding-discussion.md)
+explained FTC and FIRST in Washington, DC and included a request for broader
+state-benefiting funding. The user directed STEM-awareness placement; no funding
+outcome is claimed. These event audiences are not summed as unique people reached.
+The user supplied a group photograph from this visit December 24; its source
+and limitations are recorded with the event.
+
 Draft activities reported in the season-accomplishments summary and follow-up
 chat, including additional presentation details supplied December 11, 2026:
 
@@ -31,7 +58,9 @@ chat, including additional presentation details supplied December 11, 2026:
   and encouragement for youth to join FTC. The source lists 12 participant
   shifts totaling 61.25 reported person-hours: 7 team students contributed
   36.5 hours and 5 mentors contributed 24.75 hours. About 10,000 attended the overall
-  event; direct booth reach and recruitment outcomes are unknown.
+  event. In the December 22 speech-planning chat, the user additionally
+  reported thousands passing the booth; direct interactions, the counting
+  method, and recruitment outcomes remain unknown.
 - [October 17: Localization 101](2026-10-17-field-awareness-presentation.md)
   at FTC Learning Days at NDeavor: Paul (mentor) and Cooper (student),
   30 minutes, sharing odometry, localization, and Pedro Pathing lessons using

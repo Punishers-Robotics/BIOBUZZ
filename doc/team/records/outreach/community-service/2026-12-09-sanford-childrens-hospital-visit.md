@@ -73,9 +73,17 @@ each person's service time.
 
 These quantities describe supplies left, not additional people already reached.
 Do not add kits and bags to attendance or assume distinct recipients for each
-item. Quantities distributed during the visit, later distribution, and recipient
-feedback have not yet been recorded. No measured learning or other impact is
+item. Quantities distributed during the visit and later distribution
+have not yet been recorded. No measured learning or other impact is
 established by this account.
+
+**Feedback clarification, December 23, 2026:** While refining the judging Q&A,
+the user reported hearing back from Sanford Children's Hospital that patients
+and staff appreciated the visit. The team uses feedback like this to help
+judge outreach success. This is reported qualitative feedback, not a measured
+learning or health outcome. No original hospital message, exact quotation,
+respondent count, or durable chat link was supplied. Review remains pending;
+no patient identities or medical details are recorded.
 
 ## Supporting evidence and follow-up
 

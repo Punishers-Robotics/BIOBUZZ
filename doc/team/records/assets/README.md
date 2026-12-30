@@ -21,6 +21,65 @@ Portfolio publishing assets are separate under `portfolio\assets`.
 Copy only selected approved images there, retaining the original evidence here
 and linking its source record from the portfolio content.
 
+## Hoeven-office photograph supplied December 24, 2026
+
+The user identified `1473ff4c-e6bf-44ef-8c63-93c3bf77a23f-clipboard.jpg`
+as a picture from the existing June 29 office visit while considering page 4.
+
+- Record asset: [Office-visit group photograph](outreach/stem-awareness/2026-06-29-hoeven-office-visit.jpg).
+- Source record: [Meeting with Senator Hoeven's staff](../outreach/stem-awareness/2026-06-29-hoeven-staff-funding-discussion.md).
+- Publishing copy: `portfolio/assets/hoeven-office-visit.jpg`, byte-identical
+  to the clean record copy.
+
+The visually inspected image shows a posed group, team shirts, wooden
+doorways, and a mounted mountain lion. The full 4000 by 3000 framing is
+retained and re-encoded as JPEG without source metadata; the original upload
+is unchanged. Date and event association follow the user's account and record.
+The user selected this portfolio use, not factual review. Photographer credit
+and separate releases were not supplied or checked. No person is identified
+from appearance; the photo does not establish a meeting with the Senator
+personally or a funding outcome.
+
+## Recruiting-night photograph supplied December 24, 2026
+
+The user identified `f819ad2d-a8e9-46e6-b9bb-e2080ce8776e-clipboard.jpg`
+as May 2 during recruiting night for the BIOBUZZ season, with WDAY attending
+to cover the team and its robotics vision for the FM area.
+
+- Record asset: [WDAY recruiting-night photograph](outreach/recruitment/2026-05-02-wday-recruiting-night.jpg).
+- Source record: [Recruiting night and WDAY visit](../outreach/recruitment/2026-05-02-wday-recruiting-night.md).
+- Publishing copy: `portfolio/assets/wday-recruiting-night.jpg`, byte-identical
+  to the clean record copy.
+
+The inspected photo shows filming at a gathering with tables and a lectern.
+Full 2048 by 1538 framing is retained; the JPEG is re-encoded with source
+metadata removed, leaving the original attachment unchanged. The date and
+WDAY association are user-reported. The user requested this page-4 portfolio
+use; photographer credit and separate releases were not supplied or checked.
+No person is identified from appearance, and the image does not establish
+broadcast publication, viewer reach, or recruitment results.
+
+## System-design diagram selected December 21, 2026
+
+The user supplied a V-model screenshot with process notes, then explicitly
+requested that its picture replace the recreated diagram on the portfolio's
+"Our Engineering Process" page.
+
+- Source attachment: `6fd52f18-2606-4c4b-951f-85a2a8fb4bf0-clipboard.png`.
+- Record asset: [System-design V-model](strategy/system-design-v-model.png).
+- Source record: [Engineering process](../strategy/engineering-process.md).
+- Publishing copy: `portfolio/assets/system-design-v-model.png`, byte-identical
+  to the record asset.
+
+Only the white diagram panel is retained: x=20, y=54, width=948, height=681
+pixels from the 1476 by 2044 screenshot. Labels, colors, and diagram pixels are
+preserved without redrawing or rescaling; surrounding notes and dark background
+are excluded. The original attachment remains unchanged. The diagram explains
+the V-model; it is not evidence that the team completed any test stage.
+The user's request selects this portfolio use, not factual review. Original
+creator, creation date, source URL, and independent reuse-rights documentation
+were not supplied. No attribution is invented.
+
 ## Photos supplied December 12, 2026
 
 The user requested storage and portfolio association of these twelve attachments
@@ -82,3 +141,49 @@ strategy photo stays in records. The request authorizes this draft association
 and selected portfolio use; separate release documents were not inspected.
 No identities, attendance totals, adopted decisions, or demonstrated technical
 results are inferred from appearance. Human review remains pending.
+
+**Strategy photo selected December 20, 2026:** After the user requested a
+game-strategy page, the existing undated strategy-discussion photo above was
+copied unchanged to `portfolio/assets/strategy-discussion.jpg`. It illustrates
+discussion of scoring and ranking points, not the newer decision's adoption
+date, research dataset, or demonstrated match performance.
+
+## Outreach photos supplied December 18, 2026
+
+The user supplied seven photos, confirmed their event associations in chat,
+and explicitly approved all seven for repository storage, including identifiable
+participants. Photo 2's association was confirmed in a separate follow-up.
+Photo 3 was identified as the meeting with the Capstone headmaster and linked
+to the existing April 28 discussion, distinct from the June 3 presentation.
+No photographer credit, independently checked capture dates, durable chat link,
+or separate participant/facility release documents were supplied or inspected.
+Filename dates identify the associated events, not verified camera timestamps.
+
+| Attachment in this batch | Record asset | Supplied filename |
+|---|---|---|
+| 1 | [Nativity: gym presentation](outreach/stem-awareness/2026-02-19-nativity-presentation.jpg) | `ffd338f8-5ce0-4c8c-987d-c4a23f64e51c-clipboard.jpg` |
+| 2 | [Bobcat: conference-room presentation](outreach/fundraising/2026-02-20-bobcat-presentation.jpg) | `04a0d5c9-8903-4032-980a-4ef8887f9819-clipboard.jpg` |
+| 3 | [Capstone headmaster meeting: group and robot](outreach/recruitment/2026-04-28-capstone-headmaster.jpg) | `52b807ec-7c68-43be-a18e-3607999b61e6-clipboard.jpg` |
+| 4 | [Capstone Academy: gym presentation](outreach/recruitment/2026-06-03-capstone-academy-presentation.jpg) | `e6740037-82a6-4dd1-a5ca-3bf02c6fbe7b-clipboard.jpg` |
+| 5 | [Fargo Jet Center: group overlooking hangar](outreach/fundraising/2026-03-27-fargo-jet-center-group.jpg) | `caa40a1b-1e58-43cf-999f-5a988a6ab17a-clipboard.jpg` |
+| 6 | [Fargo Kiwanis: robot demonstration](outreach/fundraising/2026-02-24-fargo-kiwanis-presentation.jpg) | `17a7a7f1-b4aa-4440-869e-3b86a3064b8c-clipboard.jpg` |
+| 7 | [Midwest Kidfest: shared outdoor booth](outreach/stem-awareness/2026-06-05-midwest-kidfest-booth.jpg) | `967e441b-3068-4c9e-98a0-b224caef9742-clipboard.jpg` |
+
+Repository copies preserve the supplied pixel dimensions and displayed framing.
+No rotation was applied: the source orientation fields were absent or zero
+(unspecified). Copies were re-encoded as JPEGs from fresh bitmaps, removing
+source EXIF/XMP, including location metadata; only JPEG encoding properties
+remain. Original attachments are unchanged outside the repository.
+
+Each photo is linked from its event record. Photos support visible scenes, not
+independent attendance totals, identities, funding receipts, recruitment results,
+or verified event dates. Related records remain drafts pending human review.
+This batch is record intake only; no publishing copies or portfolio changes
+were made.
+
+**Subsequent portfolio selection, December 18, 2026:** The user separately
+requested more photos in the portfolio and permitted a fourth outreach page
+where useful. All seven clean record copies above were selected and copied
+unchanged to `portfolio/assets`; their event associations and evidence limits
+remain as recorded. This publishing selection does not mark records reviewed
+or authorize new attendance, funding, or recruitment claims.

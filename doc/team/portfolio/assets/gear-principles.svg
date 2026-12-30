@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <title>Gear symbol for the team's GEAR principles</title>
+  <defs>
+    <rect id="tooth" x="87" y="5" width="26" height="42" rx="3"/>
+  </defs>
+  <g fill="#003683">
+    <circle cx="100" cy="100" r="77"/>
+    <use href="#tooth"/>
+    <use href="#tooth" transform="rotate(30 100 100)"/>
+    <use href="#tooth" transform="rotate(60 100 100)"/>
+    <use href="#tooth" transform="rotate(90 100 100)"/>
+    <use href="#tooth" transform="rotate(120 100 100)"/>
+    <use href="#tooth" transform="rotate(150 100 100)"/>
+    <use href="#tooth" transform="rotate(180 100 100)"/>
+    <use href="#tooth" transform="rotate(210 100 100)"/>
+    <use href="#tooth" transform="rotate(240 100 100)"/>
+    <use href="#tooth" transform="rotate(270 100 100)"/>
+    <use href="#tooth" transform="rotate(300 100 100)"/>
+    <use href="#tooth" transform="rotate(330 100 100)"/>
+  </g>
+  <circle cx="100" cy="100" r="49" fill="#ffffff"/>
+  <circle cx="100" cy="100" r="42" fill="#EDF5FC"/>
+</svg>

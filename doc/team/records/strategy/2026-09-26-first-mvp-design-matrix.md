@@ -73,6 +73,13 @@ identifying Ri3D as the preceding steel-thread stage. That later report suppleme
 this decision record; it does not supply validation of the matrix ratings or the
 specific mechanism changes between stages.
 
+**Later strategy update, December 20, 2026:** The user reported a separate
+current game-strategy decision to focus 100% on pollen scoring, informed by
+external match-analysis research. Collection from flowers remains allowed,
+but nectar and flower scoring are excluded. See the
+[current strategy clarification](game-strategy.md#current-biobuzz-priorities-december-20-update).
+This does not change the September matrix, its ratings, or its original MVP scope.
+
 ## Open questions and follow-up
 
 Useful follow-up is to record the participating students and their contributions,

@@ -21,11 +21,20 @@ and clarified that 5 BIOBUZZ students and 5 mentors were present in addition to
 the 15 FLL students. These details supplement, rather than replace, the original
 learner count. They remain reported, not independently verified.
 
+**Speech clarification, December 23, 2026:** The user clarified that the fifteen
+students referenced in the speech were at an FLL event where the team taught
+robot programming using kits borrowed from NDSU. This supplements the existing
+fifteen-learner programming-session account with the kit lender; it does not
+add another cohort or establish a separately counted special event.
+No durable chat link or loan documentation was supplied. The kit loan and
+instruction remain reported, not independently verified.
+
 ## Purpose and actions
 
 The team hosted an FLL mentoring session for a reported 15 students at the
 West Fargo Fire Station. The team brought computers and LEGO kits, taught
 students how to program their robots, and then provided hands-on mentoring.
+The December 23 clarification identifies NDSU as the source of the borrowed kits.
 
 ## Results and observations
 
@@ -38,8 +47,15 @@ not separately reported; do not assume all remaining time was instruction.
 Individual helpers' attendance durations have not been supplied, so total
 volunteer hours have not been established.
 
+**Feedback clarification, December 23, 2026:** While refining the judging Q&A,
+the user reported hearing from FLL coaches and participants that the students
+enjoyed the event. The team uses feedback like this to help judge outreach
+success. This is reported qualitative feedback, not a demonstrated skill gain.
+No original feedback message, exact quotation, respondent count, or durable
+chat link was supplied; review remains pending.
+
 Attendance collection method, participating FLL teams, prior participation,
-learner feedback, and demonstrated skill changes have not yet been supplied.
+and demonstrated skill changes have not yet been supplied.
 This is one reported mentoring session, not evidence by itself of a sustained
 program, new FIRST recruitment, or unique season-wide reach.
 
@@ -53,7 +69,7 @@ They support the visible presentation/display scenes, not independently verified
 learner counts or outcomes. Photo 2 is selected for the portfolio's mentoring
 section. See [photo provenance and handling](../../assets/README.md#photos-supplied-december-12-2026).
 
-Approved aggregate attendance evidence, lesson materials, feedback,
+Approved aggregate attendance evidence, lesson materials, original feedback evidence,
 mentor roles, and follow-up plans have not yet been supplied. Avoid storing
 student participant lists or private contact details in the repository.
 

@@ -22,7 +22,25 @@ selected using the [September 26 design matrix](2026-09-26-first-mvp-design-matr
 The matrix compares Pollen, Pollen + Nectar, and Dual-Launcher, with weighted totals
 of 907, 842, and 794 respectively. Its arithmetic is checked; the ratings are
 planning judgments, not verified performance measurements.
-This is the initial MVP decision, not a confirmed whole-season scope.
+This remains the initial MVP decision, not evidence of a whole-season decision
+made in September. In the [December 20 game-strategy update](game-strategy.md#current-biobuzz-priorities-december-20-update),
+the user reported a newer season strategy focused 100% on pollen scoring:
+no nectar or flower scoring, while collecting pollen from flowers is allowed.
+External match-analysis research informed the reported choice; the strategy
+adoption date and demonstrated match outcomes remain unrecorded.
+
+The user's later December 20 clarification adds the decision progression:
+at the first meeting on reveal day, the team questioned whether nectar and
+flower scoring could distract from overall effectiveness. V1 was built with
+the option to enable those scoring tasks later; this is not a report that
+they were implemented. The current V2 strategy instead focuses 100% on pollen
+and maximizing hive tips in both autonomous and TeleOp. V2 build/completion
+status and the exact decision dates remain unrecorded.
+
+Draft reported alliance-partner approach: make autonomous routines easy to adjust
+to a partner's needs, enabled by the team's modular software. See the
+[adaptable autonomous clarification](game-strategy.md#adaptable-autonomous-routines);
+specific adjustments and match outcomes have not been supplied or verified.
 
 ## Iterative design plan and reported execution
 
@@ -44,6 +62,22 @@ The team's supplied definitions distinguish:
 
 These are the team's planning definitions, not official FTC requirements.
 The screenshot references "Steel thread & MVP" but does not expose a source URL.
+
+**Process clarification, December 21, 2026 (draft/reported):** The user supplied
+a [system-design and incremental-capability overview](engineering-process.md).
+It pairs design levels with tests using the V-model, defines Steel Thread as
+an end-to-end scoring cycle and MVP as its competition-ready evolution, and
+calls for strategy-led upgrades that add measurable value without breaking
+existing functionality. The overview explains the intended process; it does
+not verify completion of the test stages or introduce a Version 1-5 build history.
+
+**MVP clarification, December 26, 2026 (draft/reported):** The user reports
+that the integrated robot now consistently shoots all four balls into the
+goal, meeting the team's MVP. The
+[engineering-process clarification](engineering-process.md#strategy-led-mvp-and-subsystem-examples-december-26-clarification)
+and [mechanical account](../mechanical/README.md#updated-transfer-and-three-turret-iterations)
+record the subsystem examples and source limits. This does not independently
+verify reliability or establish completion of every V2 feature.
 
 ### Ri3D: steel-thread requirements
 
@@ -105,8 +139,21 @@ performance.
 
 ## Schedule, resources, and sustainability
 
-Not yet recorded. Record milestones, role-based responsibilities, and approved
-resource plans. Link verified fundraising results rather than duplicating them.
+**Sustainability account, December 23, 2026:** While refining the judging Q&A,
+the user reported building a team OneNote describing team operations so
+another leader can build on the team's work. The team also built a website
+and uses communication tools intended to carry across seasons. The user
+reports establishing relationships with sponsoring industry partners, with
+the stated benefit of making fundraising easier.
+
+This is draft/reported resource and relationship information, pending human
+review. No OneNote or website link, named communication tool, handover result,
+or quantified fundraising improvement was supplied or checked. No durable
+chat link supplied. The Q&A's recruitment and community-concert points remain
+plans, not newly reported recruitment results or concert proceeds.
+
+Detailed milestones, role-based responsibilities, and approved resource plans
+remain unrecorded. Link verified fundraising results rather than duplicating them.
 Do not store private financial records,
 contact details, credentials, or confidential sponsor information here.
 
@@ -122,8 +169,15 @@ An [undated strategy-discussion photo](game-strategy.md#supporting-photo-undated
 was supplied December 12, 2026. It shows scoring/ranking-point discussion
 material, not independently verified rules, an adopted decision, or match results.
 
-Reported BIOBUZZ priorities are to maximize hive tips, especially in autonomous;
-largely ignore flowers except to empty them in autonomous; and leave/park.
+Current reported BIOBUZZ priorities are to maximize hive tips, especially in
+autonomous; focus only on pollen scoring while allowing collection from
+flowers; and leave/park. This supersedes the earlier "largely ignore flowers"
+wording, not the historical mechanism or V1 completion report.
+The user supplied a [RoboCodex video](https://www.youtube.com/watch?v=qs1QseTQ1W4)
+as the source of the 8,000+ game analysis informing the choice. Its title/channel
+and public description were checked; the creator describes 8,624 BIOBUZZ
+matches across 399 events. The full video/transcript and underlying data
+were not inspected.
 The [first-MVP matrix](2026-09-26-first-mvp-design-matrix.md) and iteration plan
 above preserve related design choices and reported capabilities. Match results,
 reliability targets, and a detailed objective-to-design decision trail remain open.
@@ -133,4 +187,5 @@ reliability targets, and a detailed objective-to-design decision trail remain op
 The reported next step is additional testing before a wood-to-metal transition.
 Capture test methods, results, acceptance conditions, design changes, and student
 contributions as they become available. Plan/completion dates and material wording
-also remain open. No portfolio text or award assessment has been changed.
+also remain open. Portfolio drafting is separate from factual review and
+award assessment; neither is established by this record.

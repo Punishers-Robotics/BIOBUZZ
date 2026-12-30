@@ -84,13 +84,39 @@ receiving both at the same event.
 
 ## Current prototype status
 
-The six-page outreach/mechanical draft is not an event-ready portfolio. It has
+The thirteen-page team/outreach/strategy/process/mechanical/programming/AI-workflow draft is not an event-ready portfolio. It has
 no dedicated cover; the shared page header identifies team 30579.
-Three outreach pages reserve space for missing approved images; three mechanical
-pages retain the matrix and component story. Claims remain based on supplied
+The opening content page introduces GEAR and defined team responsibilities,
+with a neutral team-photo reservation. Four outreach pages use selected photos,
+including seven December 18 additions; the single strategy page includes the MVP
+matrix, followed by an engineering-process page and two mechanical
+component-iteration pages. Claims remain based on supplied
 records, not independently verified outcomes. The assembled document has an
-AI-assistance credit but still needs human review. The unused programming sample
-remains outside the assembled PDF.
+expanded four-page outreach section with nine additional 2026 events:
+Capstone discussions/presentation, community awareness, funding outreach, and
+the Washington, DC meeting with Hoeven's staff. Requests and interest are not
+new teams, mentors, or funding awards; audience estimates are not unique reach.
+The document has an
+AI-assistance credit but still needs human review. The programming page introduces
+the reported driver-assistance approach and planned light carry-forward, not
+verified control integration, measured improvement, or reliability.
+The second programming page names localization inputs, explains stationary
+geometry, and labels the reported shooting/Desmos process as last season's
+learning whose approach is reused this season. It does not supply
+current-season measured shot results or a fitted equation. Its geometry
+drawing is illustrative, not an official field layout.
+The game-strategy page, "Finding our MVP (pollen)," combines the September weighted
+MVP matrix and its tradeoff with the reported reveal-day question, option-preserving
+V1, and V2 focus on pollen and hive tips in auto/TeleOp, while allowing collection
+from flowers. Modular software is the reported basis for adapting autonomous
+to partners' needs. Exodus is brief context, not a detailed DECODE case study.
+Its external research is attributed, not independently validated; no detailed
+Auto Excellence routine or measured strategy-performance claim is included.
+The process page, "Our Engineering Process," uses the user-selected V-model
+picture and explains its design/test
+pairings, Steel Thread/MVP/incremental value, and reported Ri3D/V1/V2 scope.
+It does not establish completed test stages, inspection acceptance, measured
+upgrade benefits, or V2 completion.
 Compilation alone does not prove compliance, page fit, readability, eligibility,
 or factual accuracy. Use this reference before approving a final page plan and
 event edition; do not mistake the current preview build for a publishing gate.
